@@ -1,0 +1,515 @@
+[
+  {
+    "series": "higher-ground",
+    "order": 1,
+    "original": "nt16 2026-07-27 1657156CB62CF6AC2E.jpg",
+    "file": "public/photography/higher-ground/01.jpg",
+    "sha256": "718e784ff4af08eba3c3e8371d0ebbedf4224d4244848847d37d6de32bdf313f",
+    "alt": "Snow-covered mountain peaks beneath low cloud, above dark forested foothills."
+  },
+  {
+    "series": "higher-ground",
+    "order": 2,
+    "original": "dfuns 2026-07-27 165021F8B79E74FE1B.JPG",
+    "file": "public/photography/higher-ground/02.jpg",
+    "sha256": "270cd0dee0f0fa1564c82d63f74e440ef35277ddb4e62b1989a978a09374c988",
+    "alt": "Buildings and timber walkways on a rocky mountainside disappearing into mist."
+  },
+  {
+    "series": "higher-ground",
+    "order": 3,
+    "original": "dfuns 2026-07-27 165005474BDEAFED1C.jpg",
+    "file": "public/photography/higher-ground/03.jpg",
+    "sha256": "9de695b0219f25138dc45f72b1215c4be9cd50a8bc0fa2991eaa64168bc7570f",
+    "alt": "A fan of multicoloured prayer flags rising towards a deep blue sky and white clouds."
+  },
+  {
+    "series": "higher-ground",
+    "order": 4,
+    "original": "dfuns 2026-10-06 19513615B78919C7A8.JPG",
+    "file": "public/photography/higher-ground/04.jpg",
+    "sha256": "1716b463c72ebd43a9a48a8d295ac114cf1de3e1e3e57c308031886b6857e911",
+    "alt": "Streetlights and parked vehicles below a dark mountain silhouette at night."
+  },
+  {
+    "series": "still-water",
+    "order": 1,
+    "original": "dfuns 2026-03-07 182215A5FF2CF14D9A.JPG",
+    "file": "public/photography/still-water/01.jpg",
+    "sha256": "52cf0d29d90b74bc0443e63078fa7e6362955f5a4b37a0eb27c189ad4e96da41",
+    "alt": "A small white structure standing in blue water beneath a pale sky and distant mountains."
+  },
+  {
+    "series": "still-water",
+    "order": 2,
+    "original": "dfuns 2026-03-07 182254EBB157E3F50D.JPG",
+    "file": "public/photography/still-water/02.jpg",
+    "sha256": "17273e69ae9469a8fc765388486913ead7cf42c582cc4f8c9d4b6dd7aede79bc",
+    "alt": "A single bird above a blue lake and a narrow line crossing the water."
+  },
+  {
+    "series": "still-water",
+    "order": 3,
+    "original": "dfuns 2026-03-07 182319064474D9AE0F.JPG",
+    "file": "public/photography/still-water/03.jpg",
+    "sha256": "f15f2e9bc754094f1c6aef69f9122556afd8e4e3a014c679bbcc00d12c6a9d0a",
+    "alt": "Blue water, a distant mountain ridge and fine clouds across an open sky."
+  },
+  {
+    "series": "afterimages",
+    "order": 1,
+    "original": "1019.JPG",
+    "file": "public/photography/afterimages/01.jpg",
+    "sha256": "8f6e00e166a9fed1c83359f1c65b9152713e30d38223cd09cb8befb4e7951f75",
+    "alt": "A grainy silhouette of a person looking down against a softly lit curtain."
+  },
+  {
+    "series": "afterimages",
+    "order": 2,
+    "original": "182.PNG",
+    "file": "public/photography/afterimages/02.png",
+    "sha256": "da0cfa14de7f0718637f454502504ccede501e7f52d7056909a22079a7fcd207",
+    "alt": "A small red-lit doorway at the centre of a dark interior."
+  },
+  {
+    "series": "afterimages",
+    "order": 3,
+    "original": "181.PNG",
+    "file": "public/photography/afterimages/03.png",
+    "sha256": "c1cd3172dbf5363cadf610d3a7904f595ea85e9f2a2cf36351eff8f0f26186c2",
+    "alt": "Birds crossing a muted sky above reeds and water, with visible image grain."
+  },
+  {
+    "series": "afterimages",
+    "order": 4,
+    "original": "179.PNG",
+    "file": "public/photography/afterimages/04.png",
+    "sha256": "d0e6e75d30bf3dd0cf1ffa5b8abec2d580b6bc2ccc4edb146133cf6bfbae20fe",
+    "alt": "Dark birds scattered across a textured red sky."
+  },
+  {
+    "series": "found-details",
+    "order": 1,
+    "original": "4R9A0274.JPG",
+    "file": "public/photography/found-details/01.jpg",
+    "sha256": "169a4b243a865f11469681c936f67c1b875400b686181a579453278f83f00078",
+    "alt": "The ears and grey mane of an animal seen from behind in cool blue light."
+  },
+  {
+    "series": "found-details",
+    "order": 2,
+    "original": "4R9A0276.jpg",
+    "file": "public/photography/found-details/02.jpg",
+    "sha256": "33a6321a421415a8e74e2b66f18a7757da93830c561187a42bfe14d86bb7db2c",
+    "alt": "A small wooden Dog Parking sign attached to a tree outside a shop."
+  },
+  {
+    "series": "found-details",
+    "order": 3,
+    "original": "BC6A7087-8211-429A-AB01-A357D650F675.PNG",
+    "file": "public/photography/found-details/03.png",
+    "sha256": "9bd420a28864f52b3b3743f14f33d65a79c06fe06934ab457e81de0d843e230b",
+    "alt": "A metallic skeletal sculpture embedded in a dark, textured display wall."
+  },
+  {
+    "series": "cut-and-compose",
+    "order": 1,
+    "original": "202.PNG",
+    "file": "public/photography/cut-and-compose/01.png",
+    "sha256": "4891bed9589d8cb5b9a50c2b8b1e85ac1c8556eaa1bb12023d91a868d126a7e4",
+    "alt": "A mixed-media collage of street musicians, a peach-coloured building and a red circular graphic."
+  },
+  {
+    "series": "cut-and-compose",
+    "order": 2,
+    "original": "203.PNG",
+    "file": "public/photography/cut-and-compose/02.png",
+    "sha256": "4a3acc69100fcdeeffef43101ac9c305adbd85832f07678d85fa87cb2c6f1e67",
+    "alt": "A blue-toned waterside collage with seated figures, a large pale disc and drawn white marks."
+  },
+  {
+    "series": "found-details",
+    "order": 4,
+    "original": "4R9A7869.jpg",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/found-details/n01-branch-and-moon.jpg",
+    "sha256": "1cce3525efa4c3f0e269c554b1b1328c8e533d0185d3002ce4edc1e8b6221e66",
+    "sourceSha256": "1cce3525efa4c3f0e269c554b1b1328c8e533d0185d3002ce4edc1e8b6221e66",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A bare branch reaching diagonally across a clear blue sky towards a small pale moon."
+  },
+  {
+    "series": "passing-through",
+    "order": 1,
+    "original": "4R9A8815.CR3",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/passing-through/n02-street-crossing.webp",
+    "sha256": "f31b7f2541a94864f51ec6ef244f137a9e7d81256bc4df804f8d648283937fe5",
+    "sourceSha256": "0048f3360d6cb10f8b0435f7c69e24d5511b438a2709bb28beef76cf55b17cfd",
+    "conversion": "System ImageIO PNG decode, then full-resolution lossless WebP browser copy. Source unchanged.",
+    "alt": "A pedestrian in a patterned garment walking past a pale storefront on a city street."
+  },
+  {
+    "series": "higher-ground",
+    "order": 5,
+    "original": "4R9A8894.jpg",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/higher-ground/n03-canyon.jpg",
+    "sha256": "49c283c1d669d2d554a2cc4385879a742931f5d5f3d630f659c70a2fa56dd793",
+    "sourceSha256": "49c283c1d669d2d554a2cc4385879a742931f5d5f3d630f659c70a2fa56dd793",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "Layered canyon walls and a winding valley beneath a pale, open sky."
+  },
+  {
+    "series": "passing-through",
+    "order": 2,
+    "original": "4R9A9641.jpg",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/passing-through/n04-bridge-cyclists.jpg",
+    "sha256": "a2a6559d0527df4d385aaf7dd551fa549d0ec08477216ee38d7a814f352f0288",
+    "sourceSha256": "a2a6559d0527df4d385aaf7dd551fa549d0ec08477216ee38d7a814f352f0288",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "Cyclists moving along a red suspension bridge into coastal fog."
+  },
+  {
+    "series": "cut-and-compose",
+    "order": 3,
+    "original": "4R9A9743.jpg",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/cut-and-compose/n05-street-musicians-source.jpg",
+    "sha256": "ed6e13d0aec639f0e798d37f2b16bd1704d443ef4acf34c4ce7e33f16572eb65",
+    "sourceSha256": "ed6e13d0aec639f0e798d37f2b16bd1704d443ef4acf34c4ce7e33f16572eb65",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "Street musicians and a moving figure in a red jacket beside a blue waterfront building."
+  },
+  {
+    "series": "still-water",
+    "order": 4,
+    "original": "4R9A9824.jpg",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/still-water/n06-blue-horizon.jpg",
+    "sha256": "cb69613216156f233edee38f0b0f3ae5e8e7978ea18c5ea101f07b260664db83",
+    "sourceSha256": "cb69613216156f233edee38f0b0f3ae5e8e7978ea18c5ea101f07b260664db83",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A small sailboat crossing blue water below a long, low mountain ridge."
+  },
+  {
+    "series": "cut-and-compose",
+    "order": 4,
+    "original": "4R9A9828.jpg",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/cut-and-compose/n07-boats-source.jpg",
+    "sha256": "3a3428e7c961001b9a26d8b23c7df9949dce38c1a9ff8b4b9a277bfa675fc02c",
+    "sourceSha256": "3a3428e7c961001b9a26d8b23c7df9949dce38c1a9ff8b4b9a277bfa675fc02c",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "Small boats and seated figures spread across bright blue water near the shore."
+  },
+  {
+    "series": "afterimages",
+    "order": 5,
+    "original": "58cf7dd662d4c2d78a2cee9382e1a582.jpg",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/afterimages/n08-moving-figures.jpg",
+    "sha256": "402cb3580018c02e72d5d4c024f1d6e442971d9685ade168f7f52d2d5d601479",
+    "sourceSha256": "402cb3580018c02e72d5d4c024f1d6e442971d9685ade168f7f52d2d5d601479",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "Blurred dark figures and light shoes caught in motion on a grey floor."
+  },
+  {
+    "series": "higher-ground",
+    "order": 6,
+    "original": "5cc12f643b6905361b8ea393f00b7e57.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/higher-ground/n09-mountain-and-cabin.jpg",
+    "sha256": "aa4037eda56d94564619e102186f1db782feeb4fb7d4e9966b8a61ec0ab73f8f",
+    "sourceSha256": "aa4037eda56d94564619e102186f1db782feeb4fb7d4e9966b8a61ec0ab73f8f",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A steep mountain peak beneath blue-grey cloud above a small cabin and trees."
+  },
+  {
+    "series": "passing-through",
+    "order": 3,
+    "original": "6653408f3712367e4f2d887615bfea11.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/passing-through/n10-hall-through-trees.jpg",
+    "sha256": "99dfe50f3e78fd6f6c43e8a0fc5f66596fee338832f89fa95fb52c580b96c4a1",
+    "sourceSha256": "99dfe50f3e78fd6f6c43e8a0fc5f66596fee338832f89fa95fb52c580b96c4a1",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A blue-roofed circular hall framed by dark trees below a streaked blue sky."
+  },
+  {
+    "series": "found-details",
+    "order": 5,
+    "original": "IMG_0649.heic",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/found-details/n11-lens.webp",
+    "sha256": "1d7f20fc0b2fcc6857a74b2559e727cdc4cfe29aa073e8ac3e70b1bc4f340341",
+    "sourceSha256": "ddc97fd8903f6d0a7436bca1a69bcf27b93b7817e8d8734dde784ae40c86281d",
+    "conversion": "System ImageIO PNG decode, then full-resolution lossless WebP browser copy. Source unchanged.",
+    "alt": "A close view of an old camera lens with circular lettering and reflected warm light."
+  },
+  {
+    "series": "found-details",
+    "order": 6,
+    "original": "IMG_0959.heic",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/found-details/n12-triangular-tray.webp",
+    "sha256": "4cf63e86ecbfe8d0b66def949df401dbe07f7c0e645a543eb4d32b627c8dc9bb",
+    "sourceSha256": "20f8f618150c02af841b3b1e64f27cb751edd35636b4161cc596f85da3019712",
+    "conversion": "System ImageIO PNG decode, then full-resolution lossless WebP browser copy. Source unchanged.",
+    "alt": "A triangular metal ashtray, a cigarette and scattered ash in warm light."
+  },
+  {
+    "series": "passing-through",
+    "order": 4,
+    "original": "IMG_7816.heic",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/passing-through/n13-tall-bicycle.webp",
+    "sha256": "2538704fe8b9b546e1e4b37634ba26ded5eaa19397e402a811522180be46d121",
+    "sourceSha256": "fb365bb19cebd4ca0dcaa3cba2ac82581f8b9d5c98933b5ec98f945af94491b4",
+    "conversion": "System ImageIO PNG decode, then full-resolution lossless WebP browser copy. Source unchanged.",
+    "alt": "A rider on a tall bicycle passing a red car and roadside signs."
+  },
+  {
+    "series": "into-the-mist",
+    "order": 1,
+    "original": "IMG_8155.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/into-the-mist/n14-blue-pool.jpg",
+    "sha256": "39c001ead1846a63c93a5538ce36571c55b8b1425846b173e023278bea4f1295",
+    "sourceSha256": "39c001ead1846a63c93a5538ce36571c55b8b1425846b173e023278bea4f1295",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A vivid blue thermal pool bordered by pale mineral textures."
+  },
+  {
+    "series": "into-the-mist",
+    "order": 2,
+    "original": "IMG_8156.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/into-the-mist/n15-steam-and-figures.jpg",
+    "sha256": "6c5fb1590cdcb402a764b6564791a8e9a2dacd305876d5e5f2e1e504f45113f6",
+    "sourceSha256": "6c5fb1590cdcb402a764b6564791a8e9a2dacd305876d5e5f2e1e504f45113f6",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "Small figures on a boardwalk in drifting steam beneath trees and a blue sky."
+  },
+  {
+    "series": "passing-through",
+    "order": 5,
+    "original": "IMG_8161.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/passing-through/n16-roadside-pause.jpg",
+    "sha256": "aafb492f2f7e9b656c2372b60e965b440621e8b7f18cfbf8730baf14b931d3f1",
+    "sourceSha256": "aafb492f2f7e9b656c2372b60e965b440621e8b7f18cfbf8730baf14b931d3f1",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "Cars and campers gathered beside trees under a broad, clouded blue sky."
+  },
+  {
+    "series": "into-the-mist",
+    "order": 3,
+    "original": "IMG_8163.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/into-the-mist/n17-waterfall-in-canyon.jpg",
+    "sha256": "7d70a5df12ca3a6cdbb5949cf26e08b85e3675a207524ba073403c9375a0dd41",
+    "sourceSha256": "7d70a5df12ca3a6cdbb5949cf26e08b85e3675a207524ba073403c9375a0dd41",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A waterfall dropping through a steep wooded canyon and continuing as a narrow river."
+  },
+  {
+    "series": "still-water",
+    "order": 5,
+    "original": "IMG_8164.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/still-water/n18-lake-and-cloud.jpg",
+    "sha256": "45977a216efb7edc319922f982c9270fa7d993d6af76d1160dd8cc106849e3fa",
+    "sourceSha256": "45977a216efb7edc319922f982c9270fa7d993d6af76d1160dd8cc106849e3fa",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A bright open lake and a distant ridge below scattered white clouds."
+  },
+  {
+    "series": "higher-ground",
+    "order": 7,
+    "original": "IMG_8204.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/higher-ground/n19-boat-below-peaks.jpg",
+    "sha256": "7c3d1b0e8faa11608d741a7574d0ab08d4feb83c011eeae7e83de9c0e0762d07",
+    "sourceSha256": "7c3d1b0e8faa11608d741a7574d0ab08d4feb83c011eeae7e83de9c0e0762d07",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A small boat with passengers below a lakeside cabin and a jagged mountain range."
+  },
+  {
+    "series": "into-the-mist",
+    "order": 4,
+    "original": "IMG_8370.jpg",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/into-the-mist/n20-boat-and-rainbow.jpg",
+    "sha256": "8c3d9d63baa2c47356a369167230b01ac921637220118ccd807ecdb9aa5c4da7",
+    "sourceSha256": "8c3d9d63baa2c47356a369167230b01ac921637220118ccd807ecdb9aa5c4da7",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A tour boat above rushing blue water, white spray and a faint rainbow."
+  },
+  {
+    "series": "into-the-mist",
+    "order": 5,
+    "original": "IMG_8371.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/into-the-mist/n21-wall-of-mist.jpg",
+    "sha256": "ed338d3a81c447117e02c0bf7c1f75af1d2a56b020dc2c32f69eacbcd2e16ec5",
+    "sourceSha256": "ed338d3a81c447117e02c0bf7c1f75af1d2a56b020dc2c32f69eacbcd2e16ec5",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A broad curtain of mist rising across blue water beneath a clear sky."
+  },
+  {
+    "series": "into-the-mist",
+    "order": 6,
+    "original": "IMG_8372.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/into-the-mist/n22-falling-water.jpg",
+    "sha256": "a19b1f93bec5445a129f03309cd846ab721ab89f6578823c3b3f569148e022d1",
+    "sourceSha256": "a19b1f93bec5445a129f03309cd846ab721ab89f6578823c3b3f569148e022d1",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A wide waterfall curving into heavy spray beside a green, rocky bank."
+  },
+  {
+    "series": "afterimages",
+    "order": 6,
+    "original": "IMG_8469.HEIC",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/afterimages/n23-reflected-light.webp",
+    "sha256": "fc83efbd6073869aed75069af014206ba70ea1fdc704b127cce8bf23031ec116",
+    "sourceSha256": "0bc29d12ae6aa79e3c72601a599ea3824c5c872bfca70273445b48cb06207adf",
+    "conversion": "System ImageIO PNG decode, then full-resolution lossless WebP browser copy. Source unchanged.",
+    "alt": "A small patch of shimmering light suspended in a soft, warm-coloured field."
+  },
+  {
+    "series": "in-flight",
+    "order": 1,
+    "original": "IMG_8754.heic",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/in-flight/n24-birds-and-shore.webp",
+    "sha256": "375df9d5f4ba09719b8f2051057349a455bb60a3bda5cabc90c02ea0e5231e44",
+    "sourceSha256": "3969dfa69418f3c8a835994f7642b266c9ce7a85e3c625f42e2faf383406e757",
+    "conversion": "System ImageIO PNG decode, then full-resolution lossless WebP browser copy. Source unchanged.",
+    "alt": "White birds resting and flying over dark blue water below a distant green shore."
+  },
+  {
+    "series": "coastal-days",
+    "order": 1,
+    "original": "IMG_8918.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/coastal-days/n25-empty-beach.jpg",
+    "sha256": "39bd744c1771b93b4e81691fbcf11ef10f00d1476f725e8e3418dd30c606033f",
+    "sourceSha256": "39bd744c1771b93b4e81691fbcf11ef10f00d1476f725e8e3418dd30c606033f",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A wide, nearly empty sandy beach and a pale blue horizon."
+  },
+  {
+    "series": "coastal-days",
+    "order": 2,
+    "original": "IMG_8926.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/coastal-days/n26-palm-walk.jpg",
+    "sha256": "13d207bcf9ae10c8f84dc839229e992bddae5913658aed06016db4a222787c3d",
+    "sourceSha256": "13d207bcf9ae10c8f84dc839229e992bddae5913658aed06016db4a222787c3d",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A path and grass beside tall palms receding into the distance."
+  },
+  {
+    "series": "coastal-days",
+    "order": 3,
+    "original": "IMG_8938.jpg",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/coastal-days/n27-city-overlook.jpg",
+    "sha256": "58178077abbadc79d3390d6a20d17709207fb786a39179dfcc4b5b5e1383a774",
+    "sourceSha256": "58178077abbadc79d3390d6a20d17709207fb786a39179dfcc4b5b5e1383a774",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A city spreading down a hill towards a distant blue bay, framed by garden plants."
+  },
+  {
+    "series": "coastal-days",
+    "order": 4,
+    "original": "IMG_8951.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/coastal-days/n28-palm-road.jpg",
+    "sha256": "742f143e687d111d2456265eb5f6e96477889efb39a060deb6e3e6154f2e9d7b",
+    "sourceSha256": "742f143e687d111d2456265eb5f6e96477889efb39a060deb6e3e6154f2e9d7b",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "Cars along a palm-lined road beneath a clear blue sky."
+  },
+  {
+    "series": "coastal-days",
+    "order": 5,
+    "original": "IMG_8953.jpg",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/coastal-days/n29-sunlit-shore.jpg",
+    "sha256": "b4e55e019f7c7ddfbc1966a253f77b25a991973a0600f45f47b11c4552d813a5",
+    "sourceSha256": "b4e55e019f7c7ddfbc1966a253f77b25a991973a0600f45f47b11c4552d813a5",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "Small figures on sand and in sparkling water along a sunlit beach."
+  },
+  {
+    "series": "afterimages",
+    "order": 7,
+    "original": "IMG_9481.HEIC",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/afterimages/n30-red-neon.webp",
+    "sha256": "1908b93b6d5cab28ca883e29f32b8bf47ad8aa01c9ee128324f36fa2fb9c6c35",
+    "sourceSha256": "eaeba458d35711a6a9d814535fcc635f3bd6069b154a6aacca7701b734a52b19",
+    "conversion": "System ImageIO PNG decode, then full-resolution lossless WebP browser copy. Source unchanged.",
+    "alt": "A small red neon wordmark glowing above dark silhouettes in a red interior."
+  },
+  {
+    "series": "passing-through",
+    "order": 6,
+    "original": "bc97194f9390fd4526c8158cf9237b93.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/passing-through/n31-circular-hall.jpg",
+    "sha256": "708c5b18f68df4cc835f45c02052c430380a5be74a1e24952fcaa5e92b4260a6",
+    "sourceSha256": "708c5b18f68df4cc835f45c02052c430380a5be74a1e24952fcaa5e92b4260a6",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A circular blue-roofed hall with red columns against a deep blue sky."
+  },
+  {
+    "series": "in-flight",
+    "order": 2,
+    "original": "dqs 2026-03-11 21453811D8E1B60E65.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/in-flight/n32-wingbeat.jpg",
+    "sha256": "54145fde142113b3171909fe2a4faa1588a3166d530a984ec7c352342dc3f2d7",
+    "sourceSha256": "54145fde142113b3171909fe2a4faa1588a3166d530a984ec7c352342dc3f2d7",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A gull with wings outstretched crossing pale sunlight above a flock on the water."
+  },
+  {
+    "series": "in-flight",
+    "order": 3,
+    "original": "dqs 2026-03-11 214614108B461D4267.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/in-flight/n33-gulls-on-water.jpg",
+    "sha256": "a9a20e5c85da84b972895e4948df66e4f40c5814af7bb2bbe994f6bd2c4de9d6",
+    "sourceSha256": "a9a20e5c85da84b972895e4948df66e4f40c5814af7bb2bbe994f6bd2c4de9d6",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "White gulls and their dark reflections scattered across softly rippling water."
+  },
+  {
+    "series": "higher-ground",
+    "order": 8,
+    "original": "ed3ed60666adf7995fc79062532ac32c.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/higher-ground/n34-distant-range.jpg",
+    "sha256": "6d0b118ae12fb30c9671a44338a72217721043dd8fe7702470f1102c3be9ed9d",
+    "sourceSha256": "6d0b118ae12fb30c9671a44338a72217721043dd8fe7702470f1102c3be9ed9d",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "A long jagged mountain range beneath a clouded blue sky above an open plain."
+  },
+  {
+    "series": "still-water",
+    "order": 6,
+    "original": "f9939755913d4e5fa498cf98964cb03a.JPG",
+    "sourceDirectory": "local-source-archive/additional-photos",
+    "file": "public/photography/still-water/n35-water-and-concrete.jpg",
+    "sha256": "c9a1aa60b39bbfbff1d2c7c37a4a2dd848996c22a4a0a55ce77cedc4142e23dd",
+    "sourceSha256": "c9a1aa60b39bbfbff1d2c7c37a4a2dd848996c22a4a0a55ce77cedc4142e23dd",
+    "conversion": "Byte-identical JPEG copy.",
+    "alt": "Tiny figures walking along a curved concrete edge beside a broad plane of turquoise water."
+  }
+]

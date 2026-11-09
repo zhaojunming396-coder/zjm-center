@@ -1,0 +1,137 @@
+{
+  "slug": "in-flight",
+  "sourceFolder": "in-flight",
+  "title": "IN FLIGHT",
+  "year": "UNDATED",
+  "location": "",
+  "category": "LANDSCAPE",
+  "draft": false,
+  "cover": "n32-wingbeat.jpg",
+  "images": [
+    {
+      "id": "n24-birds-and-shore.webp",
+      "type": "photo",
+      "width": 4284,
+      "height": 5712,
+      "src": "/photography/in-flight/_derived/001-n24-birds-and-shore-1600.webp",
+      "fullSrc": "/photography/in-flight/n24-birds-and-shore.webp",
+      "alt": "White birds resting and flying over dark blue water below a distant green shore.",
+      "sources": [
+        {
+          "src": "/photography/in-flight/_derived/001-n24-birds-and-shore-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/in-flight/_derived/001-n24-birds-and-shore-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/in-flight/_derived/001-n24-birds-and-shore-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/in-flight/_derived/001-n24-birds-and-shore-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/in-flight/_derived/001-n24-birds-and-shore-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/in-flight/_derived/001-n24-birds-and-shore-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n32-wingbeat.jpg",
+      "type": "photo",
+      "width": 1440,
+      "height": 2160,
+      "src": "/photography/in-flight/_derived/002-n32-wingbeat-1440.webp",
+      "fullSrc": "/photography/in-flight/n32-wingbeat.jpg",
+      "alt": "A gull with wings outstretched crossing pale sunlight above a flock on the water.",
+      "sources": [
+        {
+          "src": "/photography/in-flight/_derived/002-n32-wingbeat-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/in-flight/_derived/002-n32-wingbeat-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/in-flight/_derived/002-n32-wingbeat-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/in-flight/_derived/002-n32-wingbeat-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/in-flight/_derived/002-n32-wingbeat-1440.webp",
+          "width": 1440
+        }
+      ]
+    },
+    {
+      "id": "n33-gulls-on-water.jpg",
+      "type": "photo",
+      "width": 2688,
+      "height": 4032,
+      "src": "/photography/in-flight/_derived/003-n33-gulls-on-water-1600.webp",
+      "fullSrc": "/photography/in-flight/n33-gulls-on-water.jpg",
+      "alt": "White gulls and their dark reflections scattered across softly rippling water.",
+      "sources": [
+        {
+          "src": "/photography/in-flight/_derived/003-n33-gulls-on-water-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/in-flight/_derived/003-n33-gulls-on-water-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/in-flight/_derived/003-n33-gulls-on-water-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/in-flight/_derived/003-n33-gulls-on-water-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/in-flight/_derived/003-n33-gulls-on-water-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/in-flight/_derived/003-n33-gulls-on-water-2400.webp",
+          "width": 2400
+        }
+      ]
+    }
+  ],
+  "description": "Wingbeats and quieter moments on the water.",
+  "presentation": {
+    "openingImage": "n32-wingbeat.jpg",
+    "endingImage": "n24-birds-and-shore.webp",
+    "spreads": [
+      {
+        "images": [
+          "n32-wingbeat.jpg"
+        ],
+        "size": "hero",
+        "align": "center",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "n33-gulls-on-water.jpg",
+          "n24-birds-and-shore.webp"
+        ],
+        "size": "large",
+        "align": "center",
+        "spacing": "pause"
+      }
+    ]
+  }
+}

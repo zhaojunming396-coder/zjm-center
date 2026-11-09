@@ -1,0 +1,270 @@
+{
+  "slug": "still-water",
+  "sourceFolder": "still-water",
+  "title": "STILL WATER",
+  "year": "2025–2026",
+  "location": "",
+  "category": "LANDSCAPE",
+  "draft": false,
+  "cover": "01.jpg",
+  "images": [
+    {
+      "id": "01.jpg",
+      "type": "photo",
+      "width": 2687,
+      "height": 4032,
+      "src": "/photography/still-water/_derived/001-01-1600.webp",
+      "fullSrc": "/photography/still-water/01.jpg",
+      "alt": "A small white structure standing in blue water beneath a pale sky and distant mountains.",
+      "sources": [
+        {
+          "src": "/photography/still-water/_derived/001-01-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/still-water/_derived/001-01-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/still-water/_derived/001-01-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/still-water/_derived/001-01-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/still-water/_derived/001-01-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/still-water/_derived/001-01-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "02.jpg",
+      "type": "photo",
+      "width": 2687,
+      "height": 4032,
+      "src": "/photography/still-water/_derived/002-02-1600.webp",
+      "fullSrc": "/photography/still-water/02.jpg",
+      "alt": "A single bird above a blue lake and a narrow line crossing the water.",
+      "sources": [
+        {
+          "src": "/photography/still-water/_derived/002-02-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/still-water/_derived/002-02-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/still-water/_derived/002-02-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/still-water/_derived/002-02-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/still-water/_derived/002-02-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/still-water/_derived/002-02-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "03.jpg",
+      "type": "photo",
+      "width": 2687,
+      "height": 4032,
+      "src": "/photography/still-water/_derived/003-03-1600.webp",
+      "fullSrc": "/photography/still-water/03.jpg",
+      "alt": "Blue water, a distant mountain ridge and fine clouds across an open sky.",
+      "sources": [
+        {
+          "src": "/photography/still-water/_derived/003-03-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/still-water/_derived/003-03-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/still-water/_derived/003-03-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/still-water/_derived/003-03-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/still-water/_derived/003-03-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/still-water/_derived/003-03-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n06-blue-horizon.jpg",
+      "type": "photo",
+      "width": 4703,
+      "height": 3104,
+      "src": "/photography/still-water/_derived/001-n06-blue-horizon-1600.webp",
+      "fullSrc": "/photography/still-water/n06-blue-horizon.jpg",
+      "alt": "A small sailboat crossing blue water below a long, low mountain ridge.",
+      "sources": [
+        {
+          "src": "/photography/still-water/_derived/001-n06-blue-horizon-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/still-water/_derived/001-n06-blue-horizon-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/still-water/_derived/001-n06-blue-horizon-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/still-water/_derived/001-n06-blue-horizon-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/still-water/_derived/001-n06-blue-horizon-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/still-water/_derived/001-n06-blue-horizon-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n18-lake-and-cloud.jpg",
+      "type": "photo",
+      "width": 3648,
+      "height": 5472,
+      "src": "/photography/still-water/_derived/002-n18-lake-and-cloud-1600.webp",
+      "fullSrc": "/photography/still-water/n18-lake-and-cloud.jpg",
+      "alt": "A bright open lake and a distant ridge below scattered white clouds.",
+      "sources": [
+        {
+          "src": "/photography/still-water/_derived/002-n18-lake-and-cloud-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/still-water/_derived/002-n18-lake-and-cloud-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/still-water/_derived/002-n18-lake-and-cloud-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/still-water/_derived/002-n18-lake-and-cloud-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/still-water/_derived/002-n18-lake-and-cloud-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/still-water/_derived/002-n18-lake-and-cloud-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n35-water-and-concrete.jpg",
+      "type": "photo",
+      "width": 5472,
+      "height": 3648,
+      "src": "/photography/still-water/_derived/003-n35-water-and-concrete-1600.webp",
+      "fullSrc": "/photography/still-water/n35-water-and-concrete.jpg",
+      "alt": "Tiny figures walking along a curved concrete edge beside a broad plane of turquoise water.",
+      "sources": [
+        {
+          "src": "/photography/still-water/_derived/003-n35-water-and-concrete-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/still-water/_derived/003-n35-water-and-concrete-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/still-water/_derived/003-n35-water-and-concrete-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/still-water/_derived/003-n35-water-and-concrete-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/still-water/_derived/003-n35-water-and-concrete-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/still-water/_derived/003-n35-water-and-concrete-2400.webp",
+          "width": 2400
+        }
+      ]
+    }
+  ],
+  "description": "Quiet surfaces, distant horizons and small traces of movement.",
+  "presentation": {
+    "openingImage": "n35-water-and-concrete.jpg",
+    "endingImage": "02.jpg",
+    "spreads": [
+      {
+        "images": [
+          "n35-water-and-concrete.jpg"
+        ],
+        "size": "hero",
+        "align": "center",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "01.jpg",
+          "03.jpg"
+        ],
+        "size": "large",
+        "align": "center",
+        "spacing": "pause"
+      },
+      {
+        "images": [
+          "n06-blue-horizon.jpg"
+        ],
+        "size": "medium",
+        "align": "left",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "n18-lake-and-cloud.jpg"
+        ],
+        "size": "medium",
+        "align": "right",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "02.jpg"
+        ],
+        "size": "hero",
+        "align": "center",
+        "spacing": "pause"
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "slug": "coastal-days",
+  "sourceFolder": "coastal-days",
+  "title": "COASTAL DAYS",
+  "year": "UNDATED",
+  "location": "",
+  "category": "LANDSCAPE",
+  "draft": false,
+  "cover": "n29-sunlit-shore.jpg",
+  "images": [
+    {
+      "id": "n25-empty-beach.jpg",
+      "type": "photo",
+      "width": 3637,
+      "height": 2433,
+      "src": "/photography/coastal-days/_derived/001-n25-empty-beach-1600.webp",
+      "fullSrc": "/photography/coastal-days/n25-empty-beach.jpg",
+      "alt": "A wide, nearly empty sandy beach and a pale blue horizon.",
+      "sources": [
+        {
+          "src": "/photography/coastal-days/_derived/001-n25-empty-beach-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/coastal-days/_derived/001-n25-empty-beach-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/coastal-days/_derived/001-n25-empty-beach-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/coastal-days/_derived/001-n25-empty-beach-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/coastal-days/_derived/001-n25-empty-beach-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/coastal-days/_derived/001-n25-empty-beach-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n26-palm-walk.jpg",
+      "type": "photo",
+      "width": 3637,
+      "height": 2433,
+      "src": "/photography/coastal-days/_derived/002-n26-palm-walk-1600.webp",
+      "fullSrc": "/photography/coastal-days/n26-palm-walk.jpg",
+      "alt": "A path and grass beside tall palms receding into the distance.",
+      "sources": [
+        {
+          "src": "/photography/coastal-days/_derived/002-n26-palm-walk-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/coastal-days/_derived/002-n26-palm-walk-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/coastal-days/_derived/002-n26-palm-walk-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/coastal-days/_derived/002-n26-palm-walk-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/coastal-days/_derived/002-n26-palm-walk-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/coastal-days/_derived/002-n26-palm-walk-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n27-city-overlook.jpg",
+      "type": "photo",
+      "width": 3282,
+      "height": 2196,
+      "src": "/photography/coastal-days/_derived/003-n27-city-overlook-1600.webp",
+      "fullSrc": "/photography/coastal-days/n27-city-overlook.jpg",
+      "alt": "A city spreading down a hill towards a distant blue bay, framed by garden plants.",
+      "sources": [
+        {
+          "src": "/photography/coastal-days/_derived/003-n27-city-overlook-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/coastal-days/_derived/003-n27-city-overlook-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/coastal-days/_derived/003-n27-city-overlook-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/coastal-days/_derived/003-n27-city-overlook-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/coastal-days/_derived/003-n27-city-overlook-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/coastal-days/_derived/003-n27-city-overlook-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n28-palm-road.jpg",
+      "type": "photo",
+      "width": 3637,
+      "height": 2433,
+      "src": "/photography/coastal-days/_derived/004-n28-palm-road-1600.webp",
+      "fullSrc": "/photography/coastal-days/n28-palm-road.jpg",
+      "alt": "Cars along a palm-lined road beneath a clear blue sky.",
+      "sources": [
+        {
+          "src": "/photography/coastal-days/_derived/004-n28-palm-road-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/coastal-days/_derived/004-n28-palm-road-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/coastal-days/_derived/004-n28-palm-road-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/coastal-days/_derived/004-n28-palm-road-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/coastal-days/_derived/004-n28-palm-road-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/coastal-days/_derived/004-n28-palm-road-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n29-sunlit-shore.jpg",
+      "type": "photo",
+      "width": 3637,
+      "height": 2433,
+      "src": "/photography/coastal-days/_derived/005-n29-sunlit-shore-1600.webp",
+      "fullSrc": "/photography/coastal-days/n29-sunlit-shore.jpg",
+      "alt": "Small figures on sand and in sparkling water along a sunlit beach.",
+      "sources": [
+        {
+          "src": "/photography/coastal-days/_derived/005-n29-sunlit-shore-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/coastal-days/_derived/005-n29-sunlit-shore-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/coastal-days/_derived/005-n29-sunlit-shore-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/coastal-days/_derived/005-n29-sunlit-shore-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/coastal-days/_derived/005-n29-sunlit-shore-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/coastal-days/_derived/005-n29-sunlit-shore-2400.webp",
+          "width": 2400
+        }
+      ]
+    }
+  ],
+  "description": "Palm-lined roads, distant streets and the edge of the sea.",
+  "presentation": {
+    "openingImage": "n29-sunlit-shore.jpg",
+    "endingImage": "n25-empty-beach.jpg",
+    "spreads": [
+      {
+        "images": [
+          "n29-sunlit-shore.jpg"
+        ],
+        "size": "hero",
+        "align": "center",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "n26-palm-walk.jpg",
+          "n28-palm-road.jpg"
+        ],
+        "size": "large",
+        "align": "center",
+        "spacing": "pause"
+      },
+      {
+        "images": [
+          "n27-city-overlook.jpg"
+        ],
+        "size": "large",
+        "align": "right",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "n25-empty-beach.jpg"
+        ],
+        "size": "large",
+        "align": "center",
+        "spacing": "pause"
+      }
+    ]
+  }
+}

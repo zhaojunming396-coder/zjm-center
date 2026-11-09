@@ -1,0 +1,301 @@
+{
+  "slug": "afterimages",
+  "sourceFolder": "afterimages",
+  "title": "AFTERIMAGES",
+  "year": "UNDATED",
+  "location": "",
+  "category": "IMAGE STUDIES",
+  "draft": false,
+  "cover": "04.png",
+  "images": [
+    {
+      "id": "01.jpg",
+      "type": "photo",
+      "width": 1920,
+      "height": 1280,
+      "src": "/photography/afterimages/_derived/001-01-1600.webp",
+      "fullSrc": "/photography/afterimages/01.jpg",
+      "alt": "A grainy silhouette of a person looking down against a softly lit curtain.",
+      "sources": [
+        {
+          "src": "/photography/afterimages/_derived/001-01-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/afterimages/_derived/001-01-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/afterimages/_derived/001-01-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/afterimages/_derived/001-01-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/afterimages/_derived/001-01-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/afterimages/_derived/001-01-1920.webp",
+          "width": 1920
+        }
+      ]
+    },
+    {
+      "id": "02.png",
+      "type": "photo",
+      "width": 1448,
+      "height": 1086,
+      "src": "/photography/afterimages/_derived/002-02-1448.webp",
+      "fullSrc": "/photography/afterimages/02.png",
+      "alt": "A small red-lit doorway at the centre of a dark interior.",
+      "sources": [
+        {
+          "src": "/photography/afterimages/_derived/002-02-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/afterimages/_derived/002-02-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/afterimages/_derived/002-02-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/afterimages/_derived/002-02-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/afterimages/_derived/002-02-1448.webp",
+          "width": 1448
+        }
+      ]
+    },
+    {
+      "id": "03.png",
+      "type": "photo",
+      "width": 1448,
+      "height": 1086,
+      "src": "/photography/afterimages/_derived/003-03-1448.webp",
+      "fullSrc": "/photography/afterimages/03.png",
+      "alt": "Birds crossing a muted sky above reeds and water, with visible image grain.",
+      "sources": [
+        {
+          "src": "/photography/afterimages/_derived/003-03-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/afterimages/_derived/003-03-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/afterimages/_derived/003-03-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/afterimages/_derived/003-03-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/afterimages/_derived/003-03-1448.webp",
+          "width": 1448
+        }
+      ]
+    },
+    {
+      "id": "04.png",
+      "type": "photo",
+      "width": 1536,
+      "height": 1024,
+      "src": "/photography/afterimages/_derived/004-04-1536.webp",
+      "fullSrc": "/photography/afterimages/04.png",
+      "alt": "Dark birds scattered across a textured red sky.",
+      "sources": [
+        {
+          "src": "/photography/afterimages/_derived/004-04-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/afterimages/_derived/004-04-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/afterimages/_derived/004-04-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/afterimages/_derived/004-04-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/afterimages/_derived/004-04-1536.webp",
+          "width": 1536
+        }
+      ]
+    },
+    {
+      "id": "n08-moving-figures.jpg",
+      "type": "photo",
+      "width": 2448,
+      "height": 2448,
+      "src": "/photography/afterimages/_derived/001-n08-moving-figures-1600.webp",
+      "fullSrc": "/photography/afterimages/n08-moving-figures.jpg",
+      "alt": "Blurred dark figures and light shoes caught in motion on a grey floor.",
+      "sources": [
+        {
+          "src": "/photography/afterimages/_derived/001-n08-moving-figures-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/afterimages/_derived/001-n08-moving-figures-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/afterimages/_derived/001-n08-moving-figures-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/afterimages/_derived/001-n08-moving-figures-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/afterimages/_derived/001-n08-moving-figures-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/afterimages/_derived/001-n08-moving-figures-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n23-reflected-light.webp",
+      "type": "photo",
+      "width": 3024,
+      "height": 4032,
+      "src": "/photography/afterimages/_derived/002-n23-reflected-light-1600.webp",
+      "fullSrc": "/photography/afterimages/n23-reflected-light.webp",
+      "alt": "A small patch of shimmering light suspended in a soft, warm-coloured field.",
+      "sources": [
+        {
+          "src": "/photography/afterimages/_derived/002-n23-reflected-light-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/afterimages/_derived/002-n23-reflected-light-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/afterimages/_derived/002-n23-reflected-light-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/afterimages/_derived/002-n23-reflected-light-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/afterimages/_derived/002-n23-reflected-light-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/afterimages/_derived/002-n23-reflected-light-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n30-red-neon.webp",
+      "type": "photo",
+      "width": 4284,
+      "height": 5712,
+      "src": "/photography/afterimages/_derived/003-n30-red-neon-1600.webp",
+      "fullSrc": "/photography/afterimages/n30-red-neon.webp",
+      "alt": "A small red neon wordmark glowing above dark silhouettes in a red interior.",
+      "sources": [
+        {
+          "src": "/photography/afterimages/_derived/003-n30-red-neon-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/afterimages/_derived/003-n30-red-neon-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/afterimages/_derived/003-n30-red-neon-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/afterimages/_derived/003-n30-red-neon-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/afterimages/_derived/003-n30-red-neon-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/afterimages/_derived/003-n30-red-neon-2400.webp",
+          "width": 2400
+        }
+      ]
+    }
+  ],
+  "description": "Grain, movement and traces of red.",
+  "presentation": {
+    "openingImage": "04.png",
+    "endingImage": "03.png",
+    "spreads": [
+      {
+        "images": [
+          "04.png"
+        ],
+        "size": "hero",
+        "align": "center",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "n30-red-neon.webp"
+        ],
+        "size": "medium",
+        "align": "right",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "02.png",
+          "01.jpg"
+        ],
+        "size": "large",
+        "align": "center",
+        "spacing": "pause"
+      },
+      {
+        "images": [
+          "n08-moving-figures.jpg"
+        ],
+        "size": "medium",
+        "align": "left",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "n23-reflected-light.webp"
+        ],
+        "size": "small",
+        "align": "right",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "03.png"
+        ],
+        "size": "large",
+        "align": "center",
+        "spacing": "pause"
+      }
+    ]
+  }
+}

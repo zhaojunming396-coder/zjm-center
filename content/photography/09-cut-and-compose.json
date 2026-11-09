@@ -1,0 +1,184 @@
+{
+  "slug": "cut-and-compose",
+  "sourceFolder": "cut-and-compose",
+  "title": "CUT & COMPOSE",
+  "year": "UNDATED",
+  "location": "",
+  "category": "COLLAGE",
+  "draft": false,
+  "cover": "01.png",
+  "images": [
+    {
+      "id": "01.png",
+      "type": "photo",
+      "width": 1619,
+      "height": 971,
+      "src": "/photography/cut-and-compose/_derived/001-01-1600.webp",
+      "fullSrc": "/photography/cut-and-compose/01.png",
+      "alt": "A mixed-media collage of street musicians, a peach-coloured building and a red circular graphic.",
+      "sources": [
+        {
+          "src": "/photography/cut-and-compose/_derived/001-01-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/001-01-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/001-01-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/001-01-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/001-01-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/001-01-1619.webp",
+          "width": 1619
+        }
+      ]
+    },
+    {
+      "id": "02.png",
+      "type": "photo",
+      "width": 1619,
+      "height": 971,
+      "src": "/photography/cut-and-compose/_derived/002-02-1600.webp",
+      "fullSrc": "/photography/cut-and-compose/02.png",
+      "alt": "A blue-toned waterside collage with seated figures, a large pale disc and drawn white marks.",
+      "sources": [
+        {
+          "src": "/photography/cut-and-compose/_derived/002-02-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/002-02-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/002-02-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/002-02-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/002-02-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/002-02-1619.webp",
+          "width": 1619
+        }
+      ]
+    },
+    {
+      "id": "n05-street-musicians-source.jpg",
+      "type": "photo",
+      "width": 5472,
+      "height": 3648,
+      "src": "/photography/cut-and-compose/_derived/001-n05-street-musicians-source-1600.webp",
+      "fullSrc": "/photography/cut-and-compose/n05-street-musicians-source.jpg",
+      "alt": "Street musicians and a moving figure in a red jacket beside a blue waterfront building.",
+      "sources": [
+        {
+          "src": "/photography/cut-and-compose/_derived/001-n05-street-musicians-source-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/001-n05-street-musicians-source-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/001-n05-street-musicians-source-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/001-n05-street-musicians-source-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/001-n05-street-musicians-source-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/001-n05-street-musicians-source-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n07-boats-source.jpg",
+      "type": "photo",
+      "width": 5472,
+      "height": 3648,
+      "src": "/photography/cut-and-compose/_derived/002-n07-boats-source-1600.webp",
+      "fullSrc": "/photography/cut-and-compose/n07-boats-source.jpg",
+      "alt": "Small boats and seated figures spread across bright blue water near the shore.",
+      "sources": [
+        {
+          "src": "/photography/cut-and-compose/_derived/002-n07-boats-source-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/002-n07-boats-source-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/002-n07-boats-source-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/002-n07-boats-source-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/002-n07-boats-source-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/cut-and-compose/_derived/002-n07-boats-source-2400.webp",
+          "width": 2400
+        }
+      ]
+    }
+  ],
+  "description": "Source photographs and cut-and-compose studies.",
+  "presentation": {
+    "openingImage": "01.png",
+    "endingImage": "02.png",
+    "spreads": [
+      {
+        "images": [
+          "01.png"
+        ],
+        "size": "hero",
+        "align": "center",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "n05-street-musicians-source.jpg"
+        ],
+        "size": "medium",
+        "align": "left",
+        "spacing": "pause"
+      },
+      {
+        "images": [
+          "n07-boats-source.jpg",
+          "02.png"
+        ],
+        "size": "large",
+        "align": "center",
+        "spacing": "pause"
+      }
+    ]
+  }
+}

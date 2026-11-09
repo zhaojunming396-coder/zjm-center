@@ -1,0 +1,251 @@
+{
+  "slug": "found-details",
+  "sourceFolder": "found-details",
+  "title": "FOUND DETAILS",
+  "year": "UNDATED",
+  "location": "",
+  "category": "OBSERVATIONS",
+  "draft": false,
+  "cover": "n01-branch-and-moon.jpg",
+  "images": [
+    {
+      "id": "01.jpg",
+      "type": "photo",
+      "width": 1620,
+      "height": 1080,
+      "src": "/photography/found-details/_derived/001-01-1600.webp",
+      "fullSrc": "/photography/found-details/01.jpg",
+      "alt": "The ears and grey mane of an animal seen from behind in cool blue light.",
+      "sources": [
+        {
+          "src": "/photography/found-details/_derived/001-01-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/found-details/_derived/001-01-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/found-details/_derived/001-01-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/found-details/_derived/001-01-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/found-details/_derived/001-01-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/found-details/_derived/001-01-1620.webp",
+          "width": 1620
+        }
+      ]
+    },
+    {
+      "id": "02.jpg",
+      "type": "photo",
+      "width": 1422,
+      "height": 948,
+      "src": "/photography/found-details/_derived/002-02-1422.webp",
+      "fullSrc": "/photography/found-details/02.jpg",
+      "alt": "A small wooden Dog Parking sign attached to a tree outside a shop.",
+      "sources": [
+        {
+          "src": "/photography/found-details/_derived/002-02-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/found-details/_derived/002-02-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/found-details/_derived/002-02-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/found-details/_derived/002-02-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/found-details/_derived/002-02-1422.webp",
+          "width": 1422
+        }
+      ]
+    },
+    {
+      "id": "03.png",
+      "type": "photo",
+      "width": 1086,
+      "height": 1448,
+      "src": "/photography/found-details/_derived/003-03-1086.webp",
+      "fullSrc": "/photography/found-details/03.png",
+      "alt": "A metallic skeletal sculpture embedded in a dark, textured display wall.",
+      "sources": [
+        {
+          "src": "/photography/found-details/_derived/003-03-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/found-details/_derived/003-03-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/found-details/_derived/003-03-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/found-details/_derived/003-03-1086.webp",
+          "width": 1086
+        }
+      ]
+    },
+    {
+      "id": "n01-branch-and-moon.jpg",
+      "type": "photo",
+      "width": 3508,
+      "height": 5262,
+      "src": "/photography/found-details/_derived/001-n01-branch-and-moon-1600.webp",
+      "fullSrc": "/photography/found-details/n01-branch-and-moon.jpg",
+      "alt": "A bare branch reaching diagonally across a clear blue sky towards a small pale moon.",
+      "sources": [
+        {
+          "src": "/photography/found-details/_derived/001-n01-branch-and-moon-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/found-details/_derived/001-n01-branch-and-moon-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/found-details/_derived/001-n01-branch-and-moon-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/found-details/_derived/001-n01-branch-and-moon-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/found-details/_derived/001-n01-branch-and-moon-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/found-details/_derived/001-n01-branch-and-moon-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n11-lens.webp",
+      "type": "photo",
+      "width": 3024,
+      "height": 4032,
+      "src": "/photography/found-details/_derived/002-n11-lens-1600.webp",
+      "fullSrc": "/photography/found-details/n11-lens.webp",
+      "alt": "A close view of an old camera lens with circular lettering and reflected warm light.",
+      "sources": [
+        {
+          "src": "/photography/found-details/_derived/002-n11-lens-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/found-details/_derived/002-n11-lens-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/found-details/_derived/002-n11-lens-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/found-details/_derived/002-n11-lens-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/found-details/_derived/002-n11-lens-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/found-details/_derived/002-n11-lens-2400.webp",
+          "width": 2400
+        }
+      ]
+    },
+    {
+      "id": "n12-triangular-tray.webp",
+      "type": "photo",
+      "width": 3024,
+      "height": 4032,
+      "src": "/photography/found-details/_derived/003-n12-triangular-tray-1600.webp",
+      "fullSrc": "/photography/found-details/n12-triangular-tray.webp",
+      "alt": "A triangular metal ashtray, a cigarette and scattered ash in warm light.",
+      "sources": [
+        {
+          "src": "/photography/found-details/_derived/003-n12-triangular-tray-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/photography/found-details/_derived/003-n12-triangular-tray-640.webp",
+          "width": 640
+        },
+        {
+          "src": "/photography/found-details/_derived/003-n12-triangular-tray-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/photography/found-details/_derived/003-n12-triangular-tray-1280.webp",
+          "width": 1280
+        },
+        {
+          "src": "/photography/found-details/_derived/003-n12-triangular-tray-1600.webp",
+          "width": 1600
+        },
+        {
+          "src": "/photography/found-details/_derived/003-n12-triangular-tray-2400.webp",
+          "width": 2400
+        }
+      ]
+    }
+  ],
+  "description": "Found shapes, surfaces and small encounters.",
+  "presentation": {
+    "openingImage": "n01-branch-and-moon.jpg",
+    "endingImage": "03.png",
+    "spreads": [
+      {
+        "images": [
+          "n01-branch-and-moon.jpg"
+        ],
+        "size": "hero",
+        "align": "center",
+        "spacing": "normal"
+      },
+      {
+        "images": [
+          "01.jpg",
+          "02.jpg"
+        ],
+        "size": "large",
+        "align": "center",
+        "spacing": "pause"
+      },
+      {
+        "images": [
+          "n11-lens.webp",
+          "n12-triangular-tray.webp"
+        ],
+        "size": "large",
+        "align": "center",
+        "spacing": "pause"
+      },
+      {
+        "images": [
+          "03.png"
+        ],
+        "size": "hero",
+        "align": "center",
+        "spacing": "pause"
+      }
+    ]
+  }
+}

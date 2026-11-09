@@ -1,0 +1,515 @@
+.study {
+  --study-gap: 20px;
+  --study-space: 80px;
+  --study-meta: 11px;
+}
+
+.study figure,
+.study h1,
+.study h2,
+.study p {
+  margin: 0;
+}
+
+.photoHero,
+.fitnessA,
+.worksB,
+.about {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--study-gap);
+}
+
+.nameA,
+.nameB {
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+.role,
+.eyebrow,
+.photoCredit,
+.projectNote,
+.socials,
+.footer {
+  font-size: var(--study-meta);
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0.035em;
+}
+
+.role,
+.photoCredit,
+.projectNote,
+.footer,
+.socials > span {
+  color: var(--muted);
+}
+
+.arrow {
+  display: inline-block;
+  flex: 0 0 auto;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1;
+  transition: transform 220ms ease;
+}
+
+.study a:hover .arrow,
+.study a:focus-visible .arrow {
+  transform: translate(3px, -3px);
+}
+
+.photoA img,
+.photoB img {
+  width: 100%;
+  height: auto;
+  transition: opacity 250ms ease;
+}
+
+.photoA:hover img,
+.photoB:hover img {
+  opacity: 0.94;
+}
+
+.photoHero {
+  padding-top: 80px;
+  padding-bottom: 56px;
+  align-items: start;
+}
+
+.identityA {
+  grid-column: 1 / 5;
+  padding-top: 20px;
+}
+
+.nameA {
+  font-size: clamp(64px, 6.85vw, 104px);
+}
+
+.nameA span {
+  display: block;
+}
+
+.identityA .role {
+  margin-top: 28px;
+}
+
+.identityA .directionsA {
+  margin-top: 52px;
+  font-size: 17px;
+  line-height: 1.55;
+  letter-spacing: -0.02em;
+}
+
+.photoA {
+  grid-column: 6 / 13;
+}
+
+.photoA figcaption {
+  padding-top: 20px;
+}
+
+.photoHeadingA,
+.photoHeadingB,
+.projectTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.photoHeadingA {
+  font-size: 23px;
+}
+
+.photoCredit {
+  display: block;
+  margin-top: 10px;
+}
+
+.fitnessA {
+  border-top: 1px solid var(--line);
+  padding: 34px 0 var(--study-space);
+  align-items: start;
+}
+
+.fitnessA > .eyebrow {
+  grid-column: 1 / 3;
+  padding-top: 9px;
+  max-width: 180px;
+}
+
+.fitnessLinkA {
+  grid-column: 3 / 13;
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  column-gap: var(--study-gap);
+}
+
+.fitnessCopy {
+  grid-column: 1 / 7;
+}
+
+.projectTitle {
+  font-size: clamp(32px, 3.05vw, 44px);
+}
+
+.fitnessCopy .projectTitle {
+  max-width: 470px;
+}
+
+.study .description {
+  max-width: 380px;
+  margin-top: 24px;
+  font-size: 17px;
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+}
+
+.study .projectNote {
+  margin-top: 28px;
+}
+
+.workoutImage {
+  width: fit-content;
+}
+
+.fitnessLinkA .workoutImage {
+  grid-column: 9 / 11;
+}
+
+.workoutImage img {
+  width: 130px;
+  height: auto;
+}
+
+.identityB {
+  padding-top: 88px;
+  padding-bottom: 42px;
+}
+
+.nameB {
+  display: flex;
+  gap: 0.25em;
+  font-size: clamp(72px, 8.9vw, 144px);
+}
+
+.identityB .statementB {
+  margin-top: 26px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.015em;
+}
+
+.mobileBreak {
+  display: none;
+}
+
+.worksB {
+  padding-bottom: 88px;
+  align-items: start;
+}
+
+.photoB {
+  grid-column: 1 / 7;
+}
+
+.photoB .photoHeadingB,
+.fitnessB .projectTitle {
+  margin-top: 14px;
+}
+
+.photoHeadingB {
+  font-size: clamp(25px, 2.5vw, 36px);
+}
+
+.photoB figure {
+  margin-top: 25px;
+}
+
+.fitnessB {
+  grid-column: 9 / 13;
+}
+
+.fitnessBodyB,
+.fitnessCopyB {
+  display: contents;
+}
+
+.fitnessB .description {
+  max-width: 330px;
+  margin-top: 18px;
+}
+
+.fitnessB .workoutImage {
+  margin-top: 26px;
+}
+
+.fitnessB .workoutImage img {
+  width: 148px;
+}
+
+.about {
+  padding: 32px 0 88px;
+  border-top: 1px solid var(--line);
+}
+
+.about > h2 {
+  grid-column: 1 / 3;
+}
+
+.aboutContent {
+  grid-column: 3 / 11;
+}
+
+.aboutCopy {
+  white-space: pre-line;
+  font-size: clamp(20px, 2.15vw, 30px);
+  letter-spacing: -0.035em;
+  line-height: 1.4;
+}
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 36px;
+}
+
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.footer nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.footer a[aria-current] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  .photoHero { padding-top: 72px; }
+  .identityA { grid-column: 1 / 6; }
+  .nameA { font-size: clamp(62px, 8.3vw, 86px); }
+  .photoA { grid-column: 6 / 13; }
+  .photoHeadingA { font-size: 19px; }
+  .photoHeadingB { font-size: 25px; }
+  .fitnessB { grid-column: 8 / 13; }
+  .fitnessLinkA .workoutImage { grid-column: 9 / 11; }
+  .workoutImage img { width: 115px; }
+  .footer nav { gap: 20px; }
+  .compareLabel { display: none; }
+}
+
+@media (max-width: 767px) {
+  .study {
+    --study-gap: 16px;
+    --study-space: 52px;
+  }
+
+  .photoHero,
+  .worksB,
+  .fitnessA,
+  .about {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .photoHero {
+    padding-top: 48px;
+    padding-bottom: 40px;
+  }
+
+  .identityA,
+  .photoA {
+    grid-column: 1 / -1;
+  }
+
+  .identityA { padding-top: 0; }
+
+  .nameA {
+    display: flex;
+    gap: 0.25em;
+    font-size: clamp(36px, 11.28vw, 65px);
+    letter-spacing: -0.055em;
+    line-height: 1.08;
+  }
+
+  .identityA .role { margin-top: 16px; }
+
+  .identityA .directionsA {
+    margin-top: 24px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .photoA { margin-top: 30px; }
+  .photoA figcaption { padding-top: 16px; }
+  .photoHeadingA { font-size: 20px; }
+  .photoCredit { font-size: 11px; letter-spacing: 0.015em; }
+  .arrow { font-size: 21px; }
+
+  .fitnessA {
+    padding-top: 24px;
+    row-gap: 22px;
+  }
+
+  .fitnessA > .eyebrow {
+    grid-column: 1 / -1;
+    max-width: none;
+    padding-top: 0;
+  }
+
+  .fitnessLinkA {
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1fr) 100px;
+    column-gap: 24px;
+  }
+
+  .fitnessCopy { grid-column: 1; }
+  .fitnessLinkA .workoutImage { grid-column: 2; }
+  .workoutImage img { width: 100px; }
+  .projectTitle { font-size: 30px; gap: 8px; }
+
+  .study .description {
+    font-size: 15px;
+    margin-top: 18px;
+    line-height: 1.5;
+  }
+
+  .study .projectNote { margin-top: 22px; }
+
+  .identityB {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .nameB {
+    display: block;
+    font-size: clamp(56px, 16.4vw, 88px);
+    line-height: 0.98;
+  }
+
+  .nameB span { display: block; }
+
+  .identityB .statementB {
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.5;
+    letter-spacing: 0;
+  }
+
+  .mobileBreak { display: initial; }
+  .photoB { grid-column: 1 / -1; }
+  .photoHeadingB { font-size: 27px; gap: 8px; }
+  .photoB .photoHeadingB { margin-top: 12px; }
+  .photoB figure { margin-top: 18px; }
+
+  .fitnessB {
+    grid-column: 1 / -1;
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    align-items: start;
+  }
+
+  .fitnessBodyB { display: grid; grid-template-columns: minmax(0, 1fr) 100px; column-gap: 24px; margin-top: 20px; }
+  .fitnessCopyB { display: block; }
+  .fitnessB .projectTitle { margin-top: 0; }
+  .fitnessB .workoutImage { margin-top: 0; }
+  .fitnessB .workoutImage img { width: 100px; }
+  .fitnessB .projectNote { grid-column: 1; }
+  .worksB { padding-bottom: var(--study-space); }
+
+  .about { padding: 26px 0 52px; row-gap: 30px; }
+  .about > h2,
+  .aboutContent { grid-column: 1 / -1; }
+  .aboutCopy { font-size: 20px; }
+  .socials { margin-top: 30px; gap: 26px; }
+  .footer { flex-wrap: wrap; gap: 14px; }
+  .footer nav { flex-wrap: wrap; gap: 28px; }
+  .compareLabel { display: none; }
+}
+
+@media (max-width: 359px) {
+  .photoHeadingA { font-size: 18px; }
+  .photoHeadingB { font-size: 23px; }
+  .fitnessLinkA,
+  .fitnessBodyB { grid-template-columns: minmax(0, 1fr) 82px; gap: 16px; }
+  .workoutImage img,
+  .fitnessB .workoutImage img { width: 82px; }
+  .projectTitle { font-size: 26px; }
+}
+
+/* Approved photography-led homepage. Original A/B previews retain their proportions. */
+.refined .photoHero {
+  padding-top: 56px;
+  padding-bottom: 24px;
+}
+
+.refined .identityA {
+  grid-column: 1 / 6;
+  max-width: 490px;
+}
+
+.refined .nameA {
+  font-size: clamp(72px, 7.67vw, 116.5px);
+}
+
+.refined .identityA .role { margin-top: 24px; }
+.refined .identityA .directionsA { margin-top: 40px; }
+
+.refined .photoA {
+  grid-column: 6 / 13;
+  margin-left: -32px;
+}
+
+.refined .photoA figcaption { padding-top: 16px; }
+.refined .fitnessA { padding-top: 24px; }
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  .refined .identityA { grid-column: 1 / 7; max-width: none; }
+  .refined .nameA { font-size: clamp(69.5px, 9.296vw, 96.3px); }
+  .refined .photoA { grid-column: 7 / 13; margin-left: 0; }
+}
+
+@media (max-width: 767px) {
+  .refined .photoHero { padding-top: 40px; padding-bottom: 32px; }
+  .refined .identityA,
+  .refined .photoA { grid-column: 1 / -1; max-width: none; }
+  .refined .nameA {
+    font-size: clamp(34px, calc((100vw - 48px) * 0.144), 72px);
+    letter-spacing: -0.06em;
+  }
+  .refined .identityA .role { margin-top: 16px; }
+  .refined .identityA .directionsA { margin-top: 20px; }
+  .refined .photoA { margin-top: 26px; margin-left: 0; }
+  .refined .fitnessA { row-gap: 20px; }
+}
