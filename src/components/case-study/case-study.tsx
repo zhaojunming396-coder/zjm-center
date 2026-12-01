@@ -1,13 +1,10 @@
-import { SkipLink } from "@/components/skip-link";
 import Image from "next/image";
-import Link from "next/link";
-import { Cursor } from "@/components/cursor";
-import { profile } from "@/data/portfolio";
 import type {
   CaseMedia,
   CaseStudy as CaseStudyData,
 } from "@/data/case-studies";
 import { NextProject } from "./next-project";
+import { SiteChrome } from "@/components/site-chrome";
 import styles from "./case-study.module.css";
 
 function ProjectMedia({
@@ -86,29 +83,8 @@ export function CaseStudy({ study }: { study: CaseStudyData }) {
   const { project } = study;
 
   return (
-    <>
-      <SkipLink target="case-main">Skip to project</SkipLink>
-      <Cursor />
-      <div className={`site-shell ${styles.shell}`}>
-        <header className="site-header grid-system">
-          <Link
-            className="wordmark meta"
-            href="/"
-            aria-label="Junming Zhao home"
-          >
-            {profile.name}
-            <span className="wordmark-dot" aria-hidden="true" />
-          </Link>
-          <nav className="navigation meta" aria-label="Main navigation">
-            <Link className="text-link" href="/#work">
-              WORK
-            </Link>
-            <Link className="text-link" href="/#about">
-              ABOUT
-            </Link>
-          </nav>
-        </header>
-        <main id="case-main" tabIndex={-1} className={styles.article}>
+    <SiteChrome current="projects" mainId="case-main" skipLabel="Skip to project">
+      <div className={`${styles.shell} ${styles.article}`}>
           <article aria-labelledby="case-title">
             <div className={`grid-system ${styles.hero}`}>
               <span className={`meta muted ${styles.projectNumber}`}>
@@ -198,12 +174,11 @@ export function CaseStudy({ study }: { study: CaseStudyData }) {
               </section>
             ))}
           </article>
-        </main>
         <footer className={`grid-system ${styles.nextProject}`}>
           <p className="meta muted">NEXT PROJECT</p>
           <NextProject project={study.nextProject} />
         </footer>
       </div>
-    </>
+    </SiteChrome>
   );
 }

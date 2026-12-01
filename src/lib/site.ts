@@ -5,6 +5,12 @@ export const site = {
   description: "Portfolio of Junming Zhao — exploring AI, code, photography and digital media.",
 };
 
+export const instagram = {
+  label: "Instagram",
+  handle: "@zuijinngmang",
+  href: "https://www.instagram.com/zuijinngmang/",
+} as const;
+
 function configuredSiteUrl(): URL | undefined {
   const value = process.env.SITE_URL?.trim();
   if (!value) return undefined;

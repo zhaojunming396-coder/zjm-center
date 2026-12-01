@@ -1,5 +1,5 @@
-import { HomeStudy } from "@/components/home-studies/home-study";
+import { HomePage } from "@/components/home-page";
 
 export default function Home() {
-  return <HomeStudy version="a" published />;
+  return <HomePage />;
 }

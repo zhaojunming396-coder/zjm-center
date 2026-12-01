@@ -1,26 +1,32 @@
-import { SkipLink } from "@/components/skip-link";
-import Link from "next/link";
-import { profile } from "@/data/portfolio";
-import styles from "./photography.module.css";
+import type { ReactNode } from "react";
+import { SiteChrome } from "@/components/site-chrome";
+import { getCover, getPhotographySeries } from "@/data/photography";
+import type { DirectoryItem } from "@/components/series-directory";
 
-export function PhotographyShell({ children }: { children: React.ReactNode }) {
+export async function PhotographyShell({
+  children,
+  activeSlug,
+}: {
+  children: ReactNode;
+  activeSlug?: string;
+}) {
+  const series = await getPhotographySeries();
+  const directory: DirectoryItem[] = series.map((item) => ({
+    slug: item.slug,
+    title: item.title,
+    count: item.images.filter((image) => image.type === "photo").length,
+    cover: getCover(item),
+  }));
+
   return (
-    <div className="site-shell">
-      <SkipLink target="photography-main">Skip to photography</SkipLink>
-      <header className="site-header grid-system">
-        <Link className="wordmark meta" href="/" aria-label="Junming Zhao home">
-          {profile.name}<span className="wordmark-dot" aria-hidden="true" />
-        </Link>
-        <nav className="navigation meta" aria-label="Main navigation">
-          <Link className="text-link" href="/#work">WORK</Link>
-          <Link className="text-link" href="/#about">ABOUT</Link>
-        </nav>
-      </header>
-      <main id="photography-main" tabIndex={-1}>{children}</main>
-      <footer className={`${styles.footer} meta muted`}>
-        <span>© {profile.year} {profile.name}</span>
-        <Link className="text-link" href="/">BACK TO HOME <span aria-hidden="true">↗</span></Link>
-      </footer>
-    </div>
+    <SiteChrome
+      current="photography"
+      directory={directory}
+      activeSlug={activeSlug}
+      mainId="photography-main"
+      skipLabel="Skip to photography"
+    >
+      {children}
+    </SiteChrome>
   );
 }

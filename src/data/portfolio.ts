@@ -1,3 +1,5 @@
+import { instagram } from "@/lib/site";
+
 export type Project = {
   id: string;
   title: string;
@@ -52,7 +54,7 @@ export const projects: Project[] = [
 // Set actual social profile URLs or a mailto address; keep null until configured.
 // Unconfigured channels stay hidden until real contact details are provided.
 export const socialLinks: { label: string; href: string | null }[] = [
-  { label: "INSTAGRAM", href: null },
+  { label: "INSTAGRAM", href: instagram.href },
   { label: "GITHUB", href: null },
   { label: "EMAIL", href: null },
   { label: "WECHAT", href: null },
