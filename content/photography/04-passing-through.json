@@ -2,7 +2,7 @@
   "slug": "passing-through",
   "sourceFolder": "passing-through",
   "title": "PASSING THROUGH",
-  "year": "UNDATED",
+  "year": "2025",
   "location": "",
   "category": "OBSERVATIONS",
   "draft": false,
@@ -51,6 +51,14 @@
       "src": "/photography/passing-through/_derived/002-n04-bridge-cyclists-1600.webp",
       "fullSrc": "/photography/passing-through/n04-bridge-cyclists.jpg",
       "alt": "Cyclists moving along a red suspension bridge into coastal fog.",
+      "camera": {
+        "body": "Canon EOS R6",
+        "lens": "RF24-105mm F4-7.1 IS STM",
+        "focalLength": "27mm",
+        "aperture": "f/8",
+        "shutter": "1/250",
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/passing-through/_derived/002-n04-bridge-cyclists-480.webp",
@@ -76,7 +84,8 @@
           "src": "/photography/passing-through/_derived/002-n04-bridge-cyclists-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-07-30T03:26:52"
     },
     {
       "id": "n10-hall-through-trees.jpg",
@@ -86,6 +95,14 @@
       "src": "/photography/passing-through/_derived/003-n10-hall-through-trees-1600.webp",
       "fullSrc": "/photography/passing-through/n10-hall-through-trees.jpg",
       "alt": "A blue-roofed circular hall framed by dark trees below a streaked blue sky.",
+      "camera": {
+        "focalLength": "120mm",
+        "aperture": "f/2.8",
+        "shutter": "1/950",
+        "iso": 64,
+        "exposureCompensation": "0",
+        "body": "iPhone"
+      },
       "sources": [
         {
           "src": "/photography/passing-through/_derived/003-n10-hall-through-trees-480.webp",
@@ -111,7 +128,8 @@
           "src": "/photography/passing-through/_derived/003-n10-hall-through-trees-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-04-13T00:44:47+08:00"
     },
     {
       "id": "n13-tall-bicycle.webp",
@@ -156,6 +174,13 @@
       "src": "/photography/passing-through/_derived/005-n16-roadside-pause-1600.webp",
       "fullSrc": "/photography/passing-through/n16-roadside-pause.jpg",
       "alt": "Cars and campers gathered beside trees under a broad, clouded blue sky.",
+      "camera": {
+        "focalLength": "105mm",
+        "aperture": "f/11",
+        "shutter": "1/320",
+        "exposureCompensation": "-0.7",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/passing-through/_derived/005-n16-roadside-pause-480.webp",
@@ -191,6 +216,14 @@
       "src": "/photography/passing-through/_derived/006-n31-circular-hall-1600.webp",
       "fullSrc": "/photography/passing-through/n31-circular-hall.jpg",
       "alt": "A circular blue-roofed hall with red columns against a deep blue sky.",
+      "camera": {
+        "focalLength": "24mm",
+        "aperture": "f/1.8",
+        "shutter": "1/2200",
+        "iso": 80,
+        "exposureCompensation": "0",
+        "body": "iPhone"
+      },
       "sources": [
         {
           "src": "/photography/passing-through/_derived/006-n31-circular-hall-480.webp",
@@ -216,7 +249,8 @@
           "src": "/photography/passing-through/_derived/006-n31-circular-hall-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-04-13T00:41:11+08:00"
     }
   ],
   "description": "Movement, pauses and structures encountered along the way.",

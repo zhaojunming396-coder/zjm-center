@@ -223,10 +223,41 @@
 .alignRight:not(.pair) .portrait { margin-right: 0; }
 
 .spread figcaption {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: baseline;
+  gap: 8px 24px;
   font-size: 12px;
   color: var(--muted);
   margin-top: 16px;
   font-variant-numeric: tabular-nums;
+}
+
+.spread figcaption .cameraData,
+.viewerCaption .cameraData {
+  display: block;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.cameraData > span,
+.cameraData > time { display: block; }
+
+.cameraData .exposureData {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  font-family: var(--font-photo-data);
+  font-size: 12px;
+  letter-spacing: -0.02em;
+}
+
+.exposureData > span { white-space: nowrap; }
+
+.viewerCaption .cameraData {
+  margin-top: 8px;
+  color: #a8aaa3;
 }
 
 .pause { margin-top: 48px; }
@@ -377,8 +408,10 @@
 }
 
 .viewerBottom button { font-size: 24px; }
-.viewerCaption { color: #c9cbc3; }
-.viewerCaption a { text-decoration: underline; white-space: nowrap; }
+.viewerCaption { color: #c9cbc3; align-items: flex-start; }
+.viewerCaptionText { min-width: 0; }
+.viewerCaptionText > span { display: block; }
+.viewerCaption a { text-decoration: underline; white-space: nowrap; flex-shrink: 0; }
 
 .viewerTools {
   display: flex;
@@ -533,8 +566,8 @@
   .viewer { padding: 12px 16px; gap: 8px; }
   .viewerTools { gap: 4px; justify-content: space-between; }
   .viewerTools button { padding: 8px 4px; }
-  .viewerCaption { display: block; max-height: 116px; overflow: auto; }
-  .viewerCaption > span { display: block; line-height: 1.5; }
+  .viewerCaption { display: block; max-height: 132px; overflow: auto; }
+  .viewerCaptionText > span { display: block; line-height: 1.5; }
   .viewerCaption > a { display: flex; width: fit-content; margin-top: 4px; justify-content: start; }
   .viewerTop { gap: 12px; }
 }

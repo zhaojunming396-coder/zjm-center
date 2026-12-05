@@ -4,6 +4,8 @@ import path from "node:path";
 import sharp from "sharp";
 import { generatePhotoSources } from "./photography-images.mjs";
 
+import { photographyMetadata } from "./photography-metadata.mjs";
+
 const supported = /\.(jpe?g|png|webp)$/i;
 const coverNames = ["cover.jpg", "cover.jpeg", "cover.png", "cover.webp"];
 const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
@@ -123,7 +125,7 @@ export async function importPhotography({ root, folders, options = {}, log = con
           const width = swap ? metadata.height : metadata.width;
           const height = swap ? metadata.width : metadata.height;
           if (!width || !height) throw new Error("无法读取尺寸");
-          probes.push({ filename, width, height });
+          probes.push({ filename, width, height, metadata: photographyMetadata(metadata.exif) });
         } catch (cause) { error(`${folder}/${filename} 无法读取：${cause.message}。该系列未导入。`); }
       }
       if (probes.length !== files.length) continue;
@@ -143,7 +145,7 @@ export async function importPhotography({ root, folders, options = {}, log = con
           src: (sources.find((source) => source.width >= 1600) ?? sources.at(-1)).src,
           fullSrc: `/photography/${encodeURIComponent(folder)}/${encodeURIComponent(photo.filename)}`,
           alt: `${options.title?.trim() || "Photography series"}, image ${String(index + 1).padStart(2, "0")}`,
-          sources });
+          sources, ...photo.metadata });
       }
       const title = options.title?.trim() || "ADD SERIES TITLE";
       const year = options.year?.trim() || "";

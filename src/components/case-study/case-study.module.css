@@ -58,6 +58,35 @@
   letter-spacing: -0.015em;
 }
 
+.quickNav {
+  grid-column: 3 / 13;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.quickLink {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  padding: 7px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.quickLink:hover {
+  border-color: var(--ink);
+  background: rgb(17 17 17 / 0.04);
+}
+
+.quickLink:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
 .media {
   min-width: 0;
   margin: 0;
@@ -69,7 +98,9 @@
   aspect-ratio: 2.2 / 1;
 }
 
-.frame img {
+.wide .frame img,
+.portrait .frame img,
+.detail .frame img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -113,6 +144,13 @@
 .heroMedia .screen .frame {
   padding: 48px;
   background: var(--case-surface);
+}
+.reel .frame {
+  aspect-ratio: auto;
+  padding: 48px 24px;
+  background: var(--case-surface);
+  display: flex;
+  justify-content: center;
 }
 .mediaSequence {
   grid-column: 3 / 13;
@@ -176,12 +214,23 @@
 }
 .heroMedia {
   padding-bottom: 104px;
+  scroll-margin-top: 84px;
 }
 
 .section {
-  border-top: 1px solid var(--line);
+  position: relative;
   padding: 56px 0 96px;
   row-gap: 56px;
+  scroll-margin-top: 84px;
+}
+
+.sectionRule {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 1px;
+  background: var(--line);
 }
 
 .sectionLabel {
@@ -218,6 +267,34 @@
 .content p:last-child {
   margin-bottom: 0;
 }
+.specsGrid {
+  margin: 36px 0 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.specCell {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 18px 14px 18px 0;
+}
+.specVal {
+  margin: 0;
+  font-size: clamp(22px, 2.2vw, 30px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.specLabel {
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
 .content ul {
   list-style: none;
   padding: 0;
@@ -248,6 +325,10 @@
 
 .sectionMedia {
   grid-column: 3 / 13;
+}
+.exhibition {
+  grid-column: 3 / 13;
+  min-width: 0;
 }
 .mediaPair {
   grid-column: 5 / 13;
@@ -393,8 +474,11 @@
   .mediaPair {
     gap: 20px;
   }
-  .mediaSequence {
+  .mediaSequence,
+  .exhibition {
     grid-column: 1 / 13;
+  }
+  .mediaSequence {
     gap: 20px;
   }
   .trainingFlow {
@@ -443,6 +527,13 @@
     font-size: 17px;
     max-width: 30ch;
   }
+  .quickNav {
+    grid-column: 1 / 5;
+    margin-top: 28px;
+  }
+  .specsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .heroMedia {
     padding-bottom: 64px;
   }
@@ -456,6 +547,11 @@
     aspect-ratio: auto;
     padding: 0;
     background: transparent;
+  }
+  .heroMedia .reel .frame {
+    aspect-ratio: auto;
+    padding: 32px 16px;
+    background: var(--case-surface);
   }
   .media figcaption {
     gap: 12px;
@@ -499,6 +595,7 @@
     line-height: 1.32;
   }
   .sectionMedia,
+  .exhibition,
   .mediaPair,
   .mediaSequence {
     grid-column: 1 / 5;

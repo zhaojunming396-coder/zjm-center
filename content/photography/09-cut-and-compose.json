@@ -2,7 +2,7 @@
   "slug": "cut-and-compose",
   "sourceFolder": "cut-and-compose",
   "title": "CUT & COMPOSE",
-  "year": "UNDATED",
+  "year": "2025–2026",
   "location": "",
   "category": "COLLAGE",
   "draft": false,
@@ -86,6 +86,14 @@
       "src": "/photography/cut-and-compose/_derived/001-n05-street-musicians-source-1600.webp",
       "fullSrc": "/photography/cut-and-compose/n05-street-musicians-source.jpg",
       "alt": "Street musicians and a moving figure in a red jacket beside a blue waterfront building.",
+      "camera": {
+        "body": "Canon EOS R6",
+        "lens": "RF24-105mm F4-7.1 IS STM",
+        "focalLength": "42mm",
+        "aperture": "f/11",
+        "shutter": "1/320",
+        "exposureCompensation": "-0.3"
+      },
       "sources": [
         {
           "src": "/photography/cut-and-compose/_derived/001-n05-street-musicians-source-480.webp",
@@ -111,7 +119,8 @@
           "src": "/photography/cut-and-compose/_derived/001-n05-street-musicians-source-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-07-30T07:50:42"
     },
     {
       "id": "n07-boats-source.jpg",
@@ -121,6 +130,14 @@
       "src": "/photography/cut-and-compose/_derived/002-n07-boats-source-1600.webp",
       "fullSrc": "/photography/cut-and-compose/n07-boats-source.jpg",
       "alt": "Small boats and seated figures spread across bright blue water near the shore.",
+      "camera": {
+        "body": "Canon EOS R6",
+        "lens": "RF24-105mm F4-7.1 IS STM",
+        "focalLength": "105mm",
+        "aperture": "f/32",
+        "shutter": "1/125",
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/cut-and-compose/_derived/002-n07-boats-source-480.webp",
@@ -146,7 +163,8 @@
           "src": "/photography/cut-and-compose/_derived/002-n07-boats-source-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-08-15T18:16:20"
     }
   ],
   "description": "Source photographs and cut-and-compose studies.",

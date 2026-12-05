@@ -18,7 +18,7 @@ export const profile = {
   role: "VISUAL CREATOR & CREATIVE TECHNOLOGIST",
   disciplines: "AI / CODE / IMAGE / SOUND",
   about:
-    "I'm Junming Zhao, a visual creator and creative technologist studying Music Digital Media.\n\nMy work explores photography, interactive media and creative coding.\n\nI use AI-assisted development to turn ideas into working prototypes, exploring how visual expression and interaction can come together.",
+    "I'm Junming Zhao, a visual creator and creative technologist studying Music Digital Media at Xi'an Conservatory of Music.\n\nI work between photography and interactive media, looking for how pictures, systems and interaction can belong together.\n\nI use AI-assisted development to turn ideas into working prototypes, then shape them through use.",
   year: "2026",
 };
 

@@ -2,7 +2,7 @@
   "slug": "into-the-mist",
   "sourceFolder": "into-the-mist",
   "title": "INTO THE MIST",
-  "year": "UNDATED",
+  "year": "2025",
   "location": "",
   "category": "LANDSCAPE",
   "draft": false,
@@ -16,6 +16,13 @@
       "src": "/photography/into-the-mist/_derived/001-n14-blue-pool-1600.webp",
       "fullSrc": "/photography/into-the-mist/n14-blue-pool.jpg",
       "alt": "A vivid blue thermal pool bordered by pale mineral textures.",
+      "camera": {
+        "focalLength": "32mm",
+        "aperture": "f/10",
+        "shutter": "1/320",
+        "exposureCompensation": "0",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/into-the-mist/_derived/001-n14-blue-pool-480.webp",
@@ -51,6 +58,13 @@
       "src": "/photography/into-the-mist/_derived/002-n15-steam-and-figures-1600.webp",
       "fullSrc": "/photography/into-the-mist/n15-steam-and-figures.jpg",
       "alt": "Small figures on a boardwalk in drifting steam beneath trees and a blue sky.",
+      "camera": {
+        "focalLength": "105mm",
+        "aperture": "f/13",
+        "shutter": "1/400",
+        "exposureCompensation": "-0.7",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/into-the-mist/_derived/002-n15-steam-and-figures-480.webp",
@@ -113,6 +127,13 @@
       "src": "/photography/into-the-mist/_derived/004-n20-boat-and-rainbow-1600.webp",
       "fullSrc": "/photography/into-the-mist/n20-boat-and-rainbow.jpg",
       "alt": "A tour boat above rushing blue water, white spray and a faint rainbow.",
+      "camera": {
+        "focalLength": "48mm",
+        "aperture": "f/10",
+        "shutter": "1/250",
+        "exposureCompensation": "0",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/into-the-mist/_derived/004-n20-boat-and-rainbow-480.webp",
@@ -148,6 +169,13 @@
       "src": "/photography/into-the-mist/_derived/005-n21-wall-of-mist-1600.webp",
       "fullSrc": "/photography/into-the-mist/n21-wall-of-mist.jpg",
       "alt": "A broad curtain of mist rising across blue water beneath a clear sky.",
+      "camera": {
+        "focalLength": "24mm",
+        "aperture": "f/11",
+        "shutter": "1/500",
+        "exposureCompensation": "+0.3",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/into-the-mist/_derived/005-n21-wall-of-mist-480.webp",
@@ -183,6 +211,13 @@
       "src": "/photography/into-the-mist/_derived/006-n22-falling-water-1600.webp",
       "fullSrc": "/photography/into-the-mist/n22-falling-water.jpg",
       "alt": "A wide waterfall curving into heavy spray beside a green, rocky bank.",
+      "camera": {
+        "focalLength": "50mm",
+        "aperture": "f/9",
+        "shutter": "1/200",
+        "exposureCompensation": "+0.3",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/into-the-mist/_derived/006-n22-falling-water-480.webp",

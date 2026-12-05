@@ -3,9 +3,9 @@ import { projects, type Project } from "./portfolio";
 export type CaseMedia = {
   id: string;
   label: string;
-  alt: string;
-  format: "wide" | "portrait" | "detail" | "screen" | "capture";
-  src: string;
+  alt?: string;
+  format: "wide" | "portrait" | "detail" | "screen" | "capture" | "reel";
+  src?: string;
   width?: number;
   height?: number;
   note?: string;
@@ -15,7 +15,9 @@ export type CaseSection = {
   id: string;
   number?: string;
   title: string;
+  lcd?: string;
   paragraphs?: string[];
+  specs?: { value: string; label: string }[];
   items?: string[];
   itemStyle?: "system" | "principles" | "results";
   emphasis?: string;
@@ -23,11 +25,14 @@ export type CaseSection = {
   reflection?: string;
   media?: CaseMedia[];
   mediaLayout?: "training-flow";
+  exhibition?: "sandbox" | "atlas" | "blueprint";
 };
 
 export type CaseStudy = {
   project: Project;
   description: string;
+  heroLcd?: string;
+  quickLinks?: { label: string; href: string }[];
   heroMedia: CaseMedia;
   sections: CaseSection[];
   nextProject: Project;
@@ -36,133 +41,106 @@ export type CaseStudy = {
 export const fitnessAi: CaseStudy = {
   project: projects[0],
   description:
-    "A personal training system designed around real workout habits.",
+    "A native WeChat Mini Program for strength training — single-exercise focus, 3D form cues and readable progress.",
+  heroLcd: "02 / BUILD · FITNESS AI v0.4.0",
+  quickLinks: [
+    { label: "Live Reel", href: "#hero-reel" },
+    { label: "01 Try It Live", href: "#try-it-live" },
+    { label: "03 29-Exercise Atlas", href: "#system" },
+    { label: "04 8-Week Plan & Recovery", href: "#design" },
+    { label: "06 Iteration", href: "#iteration" },
+  ],
   heroMedia: {
     id: "01",
-    label: "TRAINING INTERFACE",
-    src: "/images/fitness-ai/fitness-home.png",
-    alt: "The running training app's today screen, showing the upper-body plan, warm-up and start-workout action",
-    format: "screen",
-    width: 780,
-    height: 1688,
-    note: "Actual H5 interface · 390 × 844 viewport",
+    label: "LIVE PRODUCT REEL · v0.4.0",
+    alt: "Code-generated animated showcase of Fitness AI v0.4.0 WeChat Mini Program",
+    format: "reel",
+    note: "1:1 interactive reel of the finished WeChat Mini Program v0.4.0 (Today → 3D Guide Drawer → PR & Rest Dock → Canvas Poster → Analytics).",
   },
   sections: [
     {
       id: "overview",
       title: "OVERVIEW",
+      lcd: "02 / BUILD · OVERVIEW",
       paragraphs: [
-        "Fitness AI is a personal training tool designed to simplify workout planning, tracking and progression.",
+        "Fitness AI is a native WeChat Mini Program built to remove friction between workout planning, weight logging, rest timing and progression analysis.",
         "Designed and developed as an ongoing personal experiment combining product thinking and real training habits.",
+      ],
+      specs: [
+        { value: "09", label: "Native WXML Pages" },
+        { value: "29", label: "3D Exercise Guides" },
+        { value: "56", label: "Automated Checks" },
+        { value: "Local-First", label: "Zero External API" },
       ],
     },
     {
-      id: "problem",
+      id: "try-it-live",
       number: "01",
+      title: "TRY IT LIVE",
+      lcd: "01 / TRY IT LIVE · SANDBOX",
+      paragraphs: [
+        "Instead of leaving the case study as static screens, you can run a full training loop right here — inspect 3D exercise cues, adjust loads, trigger PR badges with a live rest timer and export a real Canvas workout poster.",
+      ],
+      exhibition: "sandbox",
+    },
+    {
+      id: "problem",
+      number: "02",
       title: "PROBLEM",
+      lcd: "02 / PROBLEM · TRAINING FRICTION",
       paragraphs: [
         "During training, workout plans, weight and rep logging, rest timing and training history often sit in separate tools or workflows.",
-        "Fitness AI brings these frequent actions into one simple mobile experience.",
+        "Fitness AI brings these frequent actions into one focused mobile experience.",
       ],
     },
     {
       id: "system",
-      number: "02",
-      title: "SYSTEM",
-      mediaLayout: "training-flow",
+      number: "03",
+      title: "SYSTEM & 29-EXERCISE ATLAS",
+      lcd: "03 / SYSTEM · 29-EXERCISE ATLAS",
       itemStyle: "system",
       items: [
-        "Workout planning",
-        "Exercise library",
-        "Weight & rep tracking",
-        "Rest timer",
-        "Training history",
-        "Training completion",
-        "Reminder / validation",
-        "Estimated training weights",
+        "Workout planning & schedule",
+        "Single-exercise focus mode",
+        "29 3D form & muscle guides",
+        "Rule-based weight & warm-up math",
+        "Live rest countdown dock",
+        "NEW PR & Epley 1RM trends",
+        "Nutrition & bodyweight tracking",
+        "Minimal Canvas workout poster",
       ],
-      media: [
-        {
-          id: "02B",
-          label: "ACTIVE WORKOUT",
-          src: "/images/fitness-ai/fitness-weight-reps.png",
-          alt: "A real lat-pulldown entry with the app's recommended 45kg, 12 repetitions and RIR 2 selected in an isolated demonstration session",
-          format: "screen",
-          width: 780,
-          height: 1688,
-          note: "Weight and rep logging during training.",
-        },
-        {
-          id: "02A",
-          label: "WORKOUT PLAN",
-          src: "/images/fitness-ai/fitness-plan.png",
-          alt: "The real workout-detail screen showing warm-up, exercise targets, rest duration and RIR",
-          format: "screen",
-          width: 780,
-          height: 1688,
-          note: "Training structure before a session.",
-        },
-        {
-          id: "02C",
-          label: "SESSION SUMMARY",
-          src: "/images/fitness-ai/fitness-completion.png",
-          alt: "The app-generated workout summary after saving two demonstration sets, showing 2 of 18 sets and a calculated volume of 780 kg-repetitions",
-          format: "screen",
-          width: 780,
-          height: 1688,
-          note: "A saved session with two demonstration sets.",
-        },
-      ],
+      exhibition: "atlas",
     },
     {
       id: "design",
-      number: "03",
-      title: "DESIGN",
+      number: "04",
+      title: "PERIODIZATION & RECOVERY",
+      lcd: "04 / PLAN · 8-WEEK & RECOVERY",
       itemStyle: "principles",
       items: [
-        "Mobile-first",
-        "Simple interactions",
-        "Fast logging during workouts",
-        "Minimal interruption during training",
+        "8-week 3-block progression cadence",
+        "Automated Week 5 deload safeguard",
+        "Daily protein target & supplement loop",
+        "Brief actions sized for gym rest windows",
       ],
-      media: [
-        {
-          id: "03",
-          label: "SET COMPLETE / REST TIMER",
-          src: "/images/fitness-ai/fitness-rest-timer.png",
-          alt: "The actual active-workout screen after completing a demonstration set, with 90 seconds of rest, a skip action and exercise navigation",
-          format: "screen",
-          width: 780,
-          height: 1688,
-          note: "操作演示 · 完成一组后由 App 自动启动休息计时",
-        },
-        {
-          id: "04",
-          label: "INPUT / VALIDATION",
-          src: "/images/fitness-ai/fitness-validation-detail.png",
-          alt: "An unedited component screenshot containing set number, weight and repetition inputs, all RIR options, completion action, and the real missing-field validation message",
-          format: "capture",
-          width: 648,
-          height: 620,
-          note: "原生局部截图 · 保留字段、操作和错误提示上下文",
-        },
-      ],
+      exhibition: "blueprint",
     },
     {
       id: "development",
-      number: "04",
+      number: "05",
       title: "AI-ASSISTED DEVELOPMENT",
+      lcd: "05 / DEVELOPMENT · RULE ENGINE",
       paragraphs: [
-        "Fitness AI was developed through an iterative AI-assisted workflow.",
-        "AI supported rapid prototyping, interface implementation, debugging, interaction iteration and code refinement.",
-        "The current weight recommendations are rule-based; no AI model is connected.",
+        "Fitness AI was developed through an iterative AI-assisted workflow — spanning product architecture, 56 automated regression checks and native WXML/WXSS refinement.",
+        "All weight recommendations and warm-up calculations run locally via deterministic progressive-overload rules; no external AI API is called during training.",
       ],
       emphasis: "Human direction + AI-assisted development.",
     },
     {
       id: "iteration",
-      number: "05",
+      number: "06",
       title: "ITERATION",
+      lcd: "06 / ITERATION · v0.1 TO v0.4.0",
       iterations: [
         {
           version: "V0.1",
@@ -174,24 +152,31 @@ export const fitnessAi: CaseStudy = {
           version: "V0.2–0.2.1",
           title: "Stability and training experience refined.",
           detail:
-            "Fixed refresh persistence and timer activation after set completion; added vibration controls, a session summary and detailed history. Fixed horizontal overflow on mobile.",
+            "Fixed refresh persistence and timer activation after set completion; added vibration controls, a session summary and detailed history.",
         },
         {
-          version: "LATER ITERATIONS",
+          version: "V0.3",
           title: "More guidance at the point of input.",
           detail:
             "Rule-based weight estimation, weight and rep validation, and missing-input reminders.",
+        },
+        {
+          version: "V0.4.0",
+          title: "Native WeChat Mini Program & full training loop.",
+          detail:
+            "Migrated to native WXML/WXSS with 9 pages, single-exercise focus mode, 29 3D form guides, live rest dock, Gym Dark mode, Epley 1RM trends and minimal Canvas workout poster generation.",
         },
       ],
     },
     {
       id: "result",
-      number: "06",
+      number: "07",
       title: "RESULT / REFLECTION",
+      lcd: "07 / RESULT · REFLECTION",
       paragraphs: [
         "The current version connects the full training flow:",
-        "Plan → Train → Log → Rest → Complete → Review.",
-        "The design priority became reducing friction during training: keeping core actions brief enough to fit between sets, rather than adding more features.",
+        "Plan → Train → Log → Rest → Complete → Share Poster.",
+        "The design priority became reducing friction between sets: keeping core actions brief, legible and effortless enough to fit inside real gym rest windows.",
       ],
       reflection:
         "This project shifted my use of AI from a question-and-answer tool to a development collaborator. It also sharpened my focus on removing obstacles from the core task.",

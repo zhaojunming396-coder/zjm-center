@@ -1,3 +1,13 @@
+export type PhotoCamera = {
+  body?: string;
+  lens?: string;
+  focalLength?: string;
+  aperture?: string;
+  shutter?: string;
+  iso?: number;
+  exposureCompensation?: string;
+};
+
 export type Photo = {
   id: string;
   type: "photo";
@@ -7,7 +17,25 @@ export type Photo = {
   src: string;
   fullSrc?: string;
   sources?: { src: string; width: number }[];
+  camera?: PhotoCamera;
+  takenAt?: string; // EXIF DateTimeOriginal; no timezone is invented when absent.
 };
+
+export function cameraLine(photo: Photo): string | null {
+  const camera = photo.camera;
+  if (!camera && !photo.takenAt) return null;
+  const parts = [
+    photo.takenAt?.replace("T", " "),
+    camera?.body,
+    camera?.lens,
+    camera?.focalLength,
+    camera?.aperture,
+    camera?.shutter,
+    camera?.iso != null ? `ISO ${camera.iso}` : null,
+    camera?.exposureCompensation ? `${camera.exposureCompensation} EV` : null,
+  ].filter((part): part is string => Boolean(part));
+  return parts.length ? parts.join("  ·  ") : null;
+}
 
 // Reserved for a later film player; videos are not shown as playable work yet.
 export type Film = {

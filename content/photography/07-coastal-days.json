@@ -2,7 +2,7 @@
   "slug": "coastal-days",
   "sourceFolder": "coastal-days",
   "title": "COASTAL DAYS",
-  "year": "UNDATED",
+  "year": "2025",
   "location": "",
   "category": "LANDSCAPE",
   "draft": false,
@@ -41,7 +41,10 @@
           "src": "/photography/coastal-days/_derived/001-n25-empty-beach-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "camera": {
+        "body": "SP-3000"
+      }
     },
     {
       "id": "n26-palm-walk.jpg",
@@ -76,7 +79,10 @@
           "src": "/photography/coastal-days/_derived/002-n26-palm-walk-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "camera": {
+        "body": "SP-3000"
+      }
     },
     {
       "id": "n27-city-overlook.jpg",
@@ -111,7 +117,10 @@
           "src": "/photography/coastal-days/_derived/003-n27-city-overlook-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "camera": {
+        "body": "SP-3000"
+      }
     },
     {
       "id": "n28-palm-road.jpg",
@@ -146,7 +155,10 @@
           "src": "/photography/coastal-days/_derived/004-n28-palm-road-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "camera": {
+        "body": "SP-3000"
+      }
     },
     {
       "id": "n29-sunlit-shore.jpg",
@@ -181,7 +193,10 @@
           "src": "/photography/coastal-days/_derived/005-n29-sunlit-shore-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "camera": {
+        "body": "SP-3000"
+      }
     }
   ],
   "description": "Palm-lined roads, distant streets and the edge of the sea.",

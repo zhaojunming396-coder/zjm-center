@@ -40,8 +40,10 @@ src/
     photography/[slug]/page.tsx # 摄影详情
     globals.css                 # 共用设计系统与首页样式
   components/
-    home-studies/home-study.tsx # 正式首页、身份、About、导航和页脚
-    home-studies/home-study.module.css # 正式首页与本地 A/B 预览样式
+    home-page.tsx               # 已确认的 v4 编辑式首页
+    home-page.module.css        # 首页排版
+    site-chrome.tsx             # 共用导航和页脚
+    series-directory.tsx        # 摄影系列目录
     case-study/                 # 项目案例组件
     photography/                # 摄影展示、Lightbox、返回逻辑
   data/
@@ -59,8 +61,8 @@ scripts/import-photography.mjs   # npm run photo
 
 1. 在 `src/data/portfolio.ts` 的 `projects` 中编辑已完成项目。每项都需要真实 `href`、图片路径、原始 `imageWidth` / `imageHeight` 和 `imageAlt`；可用 `imageSources` 提供响应式图像。无需统一裁切。
 2. 首页的 Fitness AI 预览是 `fitness-weight-reps.png`，摄影开头图为 STILL WATER 的 `n35-water-and-concrete.jpg` 对应的响应式 WebP。完整截图及演示数据说明见 `docs/fitness-ai-assets.md`。
-3. 简介在 `profile.about`，辅助身份在 `profile.role`，社交地址在 `socialLinks`。没有真实地址时保持 `null`，正式首页完全隐藏该渠道；Instagram、GitHub、Email 和 WeChat 均未配置。
-4. 摄影新增流程保持不变：把照片放进 `public/photography/<series>/`，运行 `npm run photo`，编辑生成的 metadata 后发布。具体规则见 `docs/photography.md` 及现有摄影文档。
+3. 简介在 `profile.about`，辅助身份在 `profile.role`，社交地址在 `socialLinks`。没有真实地址时保持 `null`，正式首页完全隐藏该渠道；Instagram 已配置；GitHub、Email 和 WeChat 暂未配置。
+4. 摄影新增系列：把照片放进 `public/photography/<series>/`，运行 `npm run photo`，自动读取可用的拍摄时间与相机、镜头参数；编辑策展信息后预览。已有系列补缺用 `npm run photo:metadata` 只读检查，确认后加 `-- --write`，已有手工参数保留。具体规则见 `docs/photography.md`。发布仍需另行确认。
 5. 摄影系列的明确展示顺序与构图保存在各自 JSON 的 `presentation` 中；详见 `docs/photography-presentation.md`。不要通过修改原始照片实现排版。
 
 ## 交互与图片加载
@@ -94,7 +96,7 @@ npm run build
 
 ## 当前进展与仓库边界
 
-摄影资源与 Lightbox 优化、上线前配置检查、身份与 About（C2）均已完成。C3 已完成项目盘点，Hand-ASMR-Lab 是优先打磨的候选，尚未接入网站；Adaptive Training 与 Fitness AI 属于同一项目发展线。GitHub 上传仅保存当前成果，不等于正式部署或启用搜索引擎收录。
+已采用确认的 v4 编辑式布局，摄影资源、Lightbox、拍摄时间与镜头参数导入、身份与 About（C2）均已接通。2026-12-03 完成正式构建和桌面/手机模拟验收，详见 `docs/photography-acceptance.md`。线上部署、真机验收和依赖安全升级仍需后续处理。C3 已完成项目盘点，Hand-ASMR-Lab 是优先打磨的候选，尚未接入网站；Adaptive Training 与 Fitness AI 属于同一项目发展线。GitHub 上传仅保存当前成果，不等于正式部署或启用搜索引擎收录。
 
 仓库保留源码、锁文件、真实界面截图、摄影原文件与 WebP 衍生图。`node_modules/`、`.next/`、`out/`、本地环境变量、`.openai/`、`.agents/` 和 `.playwright-mcp/` 不提交。`.env.example` 保留空的域名配置示例。
 

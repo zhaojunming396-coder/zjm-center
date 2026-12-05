@@ -1,0 +1,121 @@
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 36px;
+  padding: 5px 12px 5px 7px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.55);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition:
+    border-color 200ms var(--ease-out),
+    background-color 200ms var(--ease-out),
+    transform 200ms var(--ease-out),
+    color 200ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .trigger:hover {
+    border-color: var(--ink);
+    background: #ffffff;
+    transform: translateY(-1px);
+  }
+}
+
+.trigger[data-open] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.trigger[data-playing]:not([data-open]) {
+  border-color: var(--ink);
+  background: rgb(255 255 255 / 0.85);
+}
+
+.disc {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgb(17 17 17 / 0.06);
+}
+
+.trigger[data-open] .disc {
+  background: rgb(245 245 242 / 0.14);
+}
+
+.icon {
+  width: 15px;
+  height: 15px;
+}
+
+.trigger[data-playing] .icon {
+  animation: spinDisc 2.6s linear infinite;
+}
+
+.label {
+  line-height: 1;
+}
+
+.glyph {
+  font-size: 11px;
+  line-height: 1;
+  color: var(--muted);
+}
+
+.trigger[data-open] .glyph {
+  color: var(--paper);
+  opacity: 0.75;
+}
+
+.eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 10px;
+}
+
+.eq i {
+  display: block;
+  width: 2px;
+  height: 100%;
+  background: currentColor;
+  border-radius: 1px;
+  transform-origin: bottom;
+  animation: eqPulse 0.85s ease-in-out infinite alternate;
+}
+
+.eq i:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.eq i:nth-child(3) {
+  animation-delay: 0.42s;
+}
+
+.trigger:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+@keyframes spinDisc {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes eqPulse {
+  0% { transform: scaleY(0.28); }
+  100% { transform: scaleY(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trigger { transition: none; }
+  .trigger[data-playing] .icon,
+  .eq i { animation: none; }
+}

@@ -2,7 +2,7 @@
   "slug": "afterimages",
   "sourceFolder": "afterimages",
   "title": "AFTERIMAGES",
-  "year": "UNDATED",
+  "year": "2025–2026",
   "location": "",
   "category": "IMAGE STUDIES",
   "draft": false,
@@ -41,7 +41,8 @@
           "src": "/photography/afterimages/_derived/001-01-1920.webp",
           "width": 1920
         }
-      ]
+      ],
+      "takenAt": "2026-08-03T00:36:07+08:00"
     },
     {
       "id": "02.png",
@@ -144,6 +145,14 @@
       "src": "/photography/afterimages/_derived/001-n08-moving-figures-1600.webp",
       "fullSrc": "/photography/afterimages/n08-moving-figures.jpg",
       "alt": "Blurred dark figures and light shoes caught in motion on a grey floor.",
+      "camera": {
+        "focalLength": "39mm",
+        "aperture": "f/2.2",
+        "shutter": "1/17",
+        "iso": 500,
+        "exposureCompensation": "0",
+        "body": "iPhone"
+      },
       "sources": [
         {
           "src": "/photography/afterimages/_derived/001-n08-moving-figures-480.webp",
@@ -169,7 +178,8 @@
           "src": "/photography/afterimages/_derived/001-n08-moving-figures-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-12-09T15:06:09+08:00"
     },
     {
       "id": "n23-reflected-light.webp",

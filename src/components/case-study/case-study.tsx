@@ -5,6 +5,11 @@ import type {
 } from "@/data/case-studies";
 import { NextProject } from "./next-project";
 import { SiteChrome } from "@/components/site-chrome";
+import { ScrollChoreography } from "@/components/scroll-choreography";
+import { FitnessShowcase } from "@/components/fitness-showcase";
+import { FitnessSandbox } from "@/components/fitness-lab/fitness-sandbox";
+import { ExerciseAtlas } from "@/components/fitness-lab/exercise-atlas";
+import { TrainingBlueprint } from "@/components/fitness-lab/training-blueprint";
 import styles from "./case-study.module.css";
 
 function ProjectMedia({
@@ -19,21 +24,25 @@ function ProjectMedia({
   return (
     <figure className={`${styles.media} ${styles[media.format]}`}>
       <div className={styles.frame}>
-        <Image
-          src={media.src}
-          alt={media.alt}
-          width={media.width ?? 1600}
-          height={media.height ?? 1200}
-          sizes={
-            sizes ??
-            (media.format === "screen"
-              ? "(max-width: 767px) calc(100vw - 48px), 390px"
-              : hero
-                ? "(max-width: 767px) calc(100vw - 48px), 92vw"
-                : "(max-width: 767px) calc(100vw - 48px), 33vw")
-          }
-          loading={hero ? "eager" : "lazy"}
-        />
+        {media.format === "reel" ? (
+          <FitnessShowcase variant="stage" />
+        ) : (
+          <Image
+            src={media.src ?? ""}
+            alt={media.alt ?? media.label}
+            width={media.width ?? 1600}
+            height={media.height ?? 1200}
+            sizes={
+              sizes ??
+              (media.format === "screen"
+                ? "(max-width: 767px) calc(100vw - 48px), 390px"
+                : hero
+                  ? "(max-width: 767px) calc(100vw - 48px), 92vw"
+                  : "(max-width: 767px) calc(100vw - 48px), 33vw")
+            }
+            loading={hero ? "eager" : "lazy"}
+          />
+        )}
       </div>
       <figcaption className="meta">
         <span>{media.id}</span>
@@ -84,9 +93,10 @@ export function CaseStudy({ study }: { study: CaseStudyData }) {
 
   return (
     <SiteChrome current="projects" mainId="case-main" skipLabel="Skip to project">
+      <ScrollChoreography />
       <div className={`${styles.shell} ${styles.article}`}>
           <article aria-labelledby="case-title">
-            <div className={`grid-system ${styles.hero}`}>
+            <div className={`grid-system ${styles.hero}`} data-lcd={study.heroLcd}>
               <span className={`meta muted ${styles.projectNumber}`}>
                 {project.id}
               </span>
@@ -98,17 +108,28 @@ export function CaseStudy({ study }: { study: CaseStudyData }) {
                 <span>{project.year}</span>
               </p>
               <p className={styles.description}>{study.description}</p>
+              {study.quickLinks?.length ? (
+                <nav className={styles.quickNav} aria-label="Case study sections">
+                  {study.quickLinks.map((item) => (
+                    <a key={item.href} className={styles.quickLink} href={item.href}>
+                      {item.label}
+                    </a>
+                  ))}
+                </nav>
+              ) : null}
             </div>
-            <div className={styles.heroMedia}>
+            <div className={styles.heroMedia} id="hero-reel" data-lcd={study.heroLcd}>
               <ProjectMedia media={study.heroMedia} hero />
             </div>
             {study.sections.map((section) => (
               <section
                 key={section.id}
                 id={section.id}
+                data-lcd={section.lcd}
                 className={`grid-system ${styles.section}`}
                 aria-labelledby={`${section.id}-heading`}
               >
+                <span className={styles.sectionRule} data-rule aria-hidden="true" />
                 <div className={styles.sectionLabel}>
                   {section.number && (
                     <span className="meta muted">{section.number}</span>
@@ -121,6 +142,16 @@ export function CaseStudy({ study }: { study: CaseStudyData }) {
                   {section.paragraphs?.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>
                   ))}
+                  {section.specs?.length ? (
+                    <dl className={styles.specsGrid}>
+                      {section.specs.map((spec) => (
+                        <div key={spec.label} className={styles.specCell}>
+                          <dt className={styles.specLabel}>{spec.label}</dt>
+                          <dd className={styles.specVal}>{spec.value}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  ) : null}
                   {section.items && (
                     <ul className={styles[section.itemStyle ?? "system"]}>
                       {section.items.map((item) => (
@@ -153,6 +184,13 @@ export function CaseStudy({ study }: { study: CaseStudyData }) {
                     </div>
                   )}
                 </div>
+                {section.exhibition ? (
+                  <div className={styles.exhibition}>
+                    {section.exhibition === "sandbox" ? <FitnessSandbox /> : null}
+                    {section.exhibition === "atlas" ? <ExerciseAtlas /> : null}
+                    {section.exhibition === "blueprint" ? <TrainingBlueprint /> : null}
+                  </div>
+                ) : null}
                 {section.media &&
                   (section.mediaLayout === "training-flow" ? (
                     <TrainingFlow media={section.media} />

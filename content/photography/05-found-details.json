@@ -2,7 +2,7 @@
   "slug": "found-details",
   "sourceFolder": "found-details",
   "title": "FOUND DETAILS",
-  "year": "UNDATED",
+  "year": "2025–2026",
   "location": "",
   "category": "OBSERVATIONS",
   "draft": false,
@@ -16,6 +16,15 @@
       "src": "/photography/found-details/_derived/001-01-1600.webp",
       "fullSrc": "/photography/found-details/01.jpg",
       "alt": "The ears and grey mane of an animal seen from behind in cool blue light.",
+      "camera": {
+        "body": "Canon EOS R6",
+        "lens": "RF24-105mm F4-7.1 IS STM",
+        "focalLength": "52mm",
+        "aperture": "f/6.3",
+        "shutter": "1/250",
+        "iso": 400,
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/found-details/_derived/001-01-480.webp",
@@ -41,7 +50,8 @@
           "src": "/photography/found-details/_derived/001-01-1620.webp",
           "width": 1620
         }
-      ]
+      ],
+      "takenAt": "2026-04-11T17:15:35+08:00"
     },
     {
       "id": "02.jpg",
@@ -51,6 +61,15 @@
       "src": "/photography/found-details/_derived/002-02-1422.webp",
       "fullSrc": "/photography/found-details/02.jpg",
       "alt": "A small wooden Dog Parking sign attached to a tree outside a shop.",
+      "camera": {
+        "body": "Canon EOS R6",
+        "lens": "RF24-105mm F4-7.1 IS STM",
+        "focalLength": "42mm",
+        "aperture": "f/6.3",
+        "shutter": "1/250",
+        "iso": 400,
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/found-details/_derived/002-02-480.webp",
@@ -72,7 +91,8 @@
           "src": "/photography/found-details/_derived/002-02-1422.webp",
           "width": 1422
         }
-      ]
+      ],
+      "takenAt": "2026-04-11T17:19:42+08:00"
     },
     {
       "id": "03.png",
@@ -109,6 +129,14 @@
       "src": "/photography/found-details/_derived/001-n01-branch-and-moon-1600.webp",
       "fullSrc": "/photography/found-details/n01-branch-and-moon.jpg",
       "alt": "A bare branch reaching diagonally across a clear blue sky towards a small pale moon.",
+      "camera": {
+        "body": "Canon EOS R6",
+        "lens": "RF24-105mm F4-7.1 IS STM",
+        "focalLength": "70mm",
+        "aperture": "f/7.1",
+        "shutter": "1/200",
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/found-details/_derived/001-n01-branch-and-moon-480.webp",
@@ -134,7 +162,8 @@
           "src": "/photography/found-details/_derived/001-n01-branch-and-moon-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-04-04T16:54:29"
     },
     {
       "id": "n11-lens.webp",

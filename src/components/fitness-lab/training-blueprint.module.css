@@ -1,0 +1,494 @@
+.blueprint {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(260px, 0.95fr);
+  gap: clamp(24px, 3.5vw, 44px);
+  align-items: start;
+  padding: clamp(22px, 3vw, 36px);
+  background: var(--case-surface, #eaeae5);
+  border-radius: 6px;
+}
+
+.left,
+.right {
+  min-width: 0;
+}
+
+.eyebrow {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.heading {
+  margin: 8px 0 0;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #1b2620;
+}
+
+/* ---------- 3 Training Blocks (W1-4 / W5 / W6-8) ---------- */
+.blocks {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.blockBtn {
+  appearance: none;
+  text-align: left;
+  border: 1px solid rgb(17 17 17 / 0.1);
+  background: rgb(255 255 255 / 0.72);
+  border-radius: 9px;
+  padding: 10px 11px;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.blockBtn:hover {
+  background: #ffffff;
+  border-color: rgb(17 17 17 / 0.28);
+}
+
+.blockBtnActive {
+  background: #1f4a35;
+  border-color: #1f4a35;
+  color: #ffffff;
+}
+
+.blockBtnActive:hover {
+  background: #1f4a35;
+  border-color: #1f4a35;
+}
+
+.blockWeeks {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: #7a8577;
+}
+
+.blockBtnActive .blockWeeks {
+  color: #cdeb7a;
+}
+
+.blockName {
+  display: block;
+  margin-top: 3px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #1b2620;
+}
+
+.blockBtnActive .blockName {
+  color: #ffffff;
+}
+
+.blockRule {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #e6e9e1;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #445046;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.deloadTag {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #eef6dc;
+  color: #1f4a35;
+  font-weight: 600;
+}
+
+/* ---------- Day 1-7 Weekly Schedule Strip ---------- */
+.daysGrid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.dayBtn {
+  appearance: none;
+  border: 1px solid rgb(17 17 17 / 0.1);
+  background: rgb(255 255 255 / 0.72);
+  border-radius: 8px;
+  padding: 7px 4px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.dayBtn:hover {
+  background: #ffffff;
+  border-color: rgb(17 17 17 / 0.28);
+}
+
+.dayBtnActive {
+  background: #1f4a35;
+  border-color: #1f4a35;
+  color: #ffffff;
+}
+
+.dayBtnActive:hover {
+  background: #1f4a35;
+  border-color: #1f4a35;
+}
+
+.dayNo {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: #7a8577;
+}
+
+.dayBtnActive .dayNo {
+  color: #cdeb7a;
+}
+
+.dayShort {
+  display: block;
+  margin-top: 2px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #1b2620;
+  white-space: nowrap;
+}
+
+.dayBtnActive .dayShort {
+  color: #ffffff;
+}
+
+/* ---------- Active Day Detail Card ---------- */
+.dayCard {
+  margin-top: 12px;
+  background: #ffffff;
+  border: 1px solid #e6e9e1;
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.dayHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dayTitle {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: #1b2620;
+}
+
+.dayMeta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #7a8577;
+}
+
+.warmupBox {
+  margin-top: 10px;
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: #f4f5f0;
+  font-size: 12px;
+  color: #445046;
+  line-height: 1.55;
+}
+
+.exList {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.exRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px solid #efefe9;
+  font-size: 13px;
+}
+
+.exRow:first-child {
+  border-top: 0;
+}
+
+.exName {
+  font-weight: 500;
+  color: #1b2620;
+}
+
+.exSpec {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #2d6347;
+  background: #eef6dc;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.restCard {
+  margin-top: 12px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #1f4a35;
+  color: #ffffff;
+}
+
+.restTitle {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #cdeb7a;
+}
+
+.restBody {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #e4efe6;
+}
+
+/* ---------- Right Column: Interactive Recovery & Nutrition Card ---------- */
+.nutritionCard {
+  background: #ffffff;
+  border: 1px solid #e6e9e1;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.nutHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.nutTitle {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: #1b2620;
+}
+
+.pctPill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #eef6dc;
+  color: #1f4a35;
+}
+
+.pctPillDone {
+  background: #cdeb7a;
+  color: #1c3a1e;
+}
+
+.barTrack {
+  margin-top: 10px;
+  height: 8px;
+  border-radius: 999px;
+  background: #f2f4ed;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 999px;
+  background: #2d6347;
+  transition: width 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.proteinNums {
+  margin-top: 10px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  color: #445046;
+}
+
+.proteinVal {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 600;
+  color: #1b2620;
+}
+
+.proteinVal span {
+  font-size: 12px;
+  font-weight: 400;
+  color: #7a8577;
+}
+
+.quickRow {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.quickBtn {
+  appearance: none;
+  border: 1px solid #d5dbd0;
+  background: #f4f5f0;
+  color: #1f4a35;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+
+.quickBtn:hover {
+  border-color: #1f4a35;
+  background: #eef6dc;
+}
+
+.quickReset {
+  margin-left: auto;
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #7a8577;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  cursor: pointer;
+  padding: 4px 6px;
+}
+
+.suppSection {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #e6e9e1;
+}
+
+.suppHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.suppTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #445046;
+}
+
+.suppCount {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #7a8577;
+}
+
+.suppRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 0;
+  border-top: 1px solid #f0f2ec;
+}
+
+.suppRow:first-of-type {
+  border-top: 0;
+}
+
+.suppName {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #1b2620;
+}
+
+.suppSub {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: #7a8577;
+}
+
+.switchBtn {
+  appearance: none;
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  border: 0;
+  padding: 2px;
+  background: #dfe4da;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: background-color 180ms ease;
+}
+
+.switchBtnOn {
+  background: #1f4a35;
+}
+
+.switchKnob {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.22);
+  transform: translateX(0);
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.switchBtnOn .switchKnob {
+  transform: translateX(20px);
+}
+
+.blockBtn:focus-visible,
+.dayBtn:focus-visible,
+.quickBtn:focus-visible,
+.quickReset:focus-visible,
+.switchBtn:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@media (max-width: 960px) {
+  .blueprint {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .blocks {
+    grid-template-columns: 1fr;
+  }
+
+  .daysGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

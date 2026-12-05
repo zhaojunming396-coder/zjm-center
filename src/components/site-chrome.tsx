@@ -2,6 +2,8 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { SkipLink } from "@/components/skip-link";
 import { Cursor } from "@/components/cursor";
+import { LcdStatus } from "@/components/lcd-status";
+import { SignalNavButton } from "@/components/signal-nav-button";
 import { instagram } from "@/lib/site";
 import { profile } from "@/data/portfolio";
 import { SeriesDirectory, type DirectoryItem } from "@/components/series-directory";
@@ -35,11 +37,15 @@ export function SiteChrome({
           <Link className={styles.wordmark} href="/" aria-label="Junming Zhao home">
             {profile.name}
           </Link>
+          <div className={styles.lcdSlot}>
+            <LcdStatus />
+          </div>
           <div className={styles.headerLinks}>
             <nav className={styles.nav} aria-label="Main navigation">
               <Link href="/photography" prefetch={false} aria-current={current === "photography" ? "page" : undefined}>
                 Photography
               </Link>
+              <SignalNavButton />
               <Link href="/#projects" aria-current={current === "projects" ? "page" : undefined}>
                 Projects
               </Link>

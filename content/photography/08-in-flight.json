@@ -2,7 +2,7 @@
   "slug": "in-flight",
   "sourceFolder": "in-flight",
   "title": "IN FLIGHT",
-  "year": "UNDATED",
+  "year": "2026",
   "location": "",
   "category": "LANDSCAPE",
   "draft": false,
@@ -82,6 +82,15 @@
       "src": "/photography/in-flight/_derived/003-n33-gulls-on-water-1600.webp",
       "fullSrc": "/photography/in-flight/n33-gulls-on-water.jpg",
       "alt": "White gulls and their dark reflections scattered across softly rippling water.",
+      "camera": {
+        "body": "iPhone 16 Pro",
+        "lens": "iPhone 16 Pro back triple camera 6.765mm f/1.78",
+        "focalLength": "48mm",
+        "aperture": "f/1.8",
+        "shutter": "1/6024",
+        "iso": 64,
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/in-flight/_derived/003-n33-gulls-on-water-480.webp",
@@ -107,7 +116,8 @@
           "src": "/photography/in-flight/_derived/003-n33-gulls-on-water-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2026-03-06T16:28:07+08:00"
     }
   ],
   "description": "Wingbeats and quieter moments on the water.",

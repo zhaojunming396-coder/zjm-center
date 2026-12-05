@@ -8,12 +8,17 @@
     "typecheck": "tsc --noEmit",
     "photo": "node scripts/import-photography.mjs",
     "photo:rebuild": "node scripts/rebuild-photography.mjs",
-    "test:photo": "node --test scripts/photography-import.test.mjs",
+    "test:photo": "node --test scripts/photography-import.test.mjs scripts/photography-metadata.test.mjs",
     "photography:import": "node scripts/import-photography.mjs",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "photo:metadata": "node scripts/read-photography-metadata.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.3.0",
     "framer-motion": "^12.23.0",
+    "gsap": "^3.15.1",
     "next": "^16.0.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"

@@ -16,6 +16,15 @@
       "src": "/photography/still-water/_derived/001-01-1600.webp",
       "fullSrc": "/photography/still-water/01.jpg",
       "alt": "A small white structure standing in blue water beneath a pale sky and distant mountains.",
+      "camera": {
+        "body": "iPhone 16 Pro",
+        "lens": "iPhone 16 Pro back camera 6.765mm f/1.78",
+        "focalLength": "35mm",
+        "aperture": "f/1.8",
+        "shutter": "1/2445",
+        "iso": 80,
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/still-water/_derived/001-01-480.webp",
@@ -41,7 +50,8 @@
           "src": "/photography/still-water/_derived/001-01-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2026-03-07T18:22:15+08:00"
     },
     {
       "id": "02.jpg",
@@ -51,6 +61,15 @@
       "src": "/photography/still-water/_derived/002-02-1600.webp",
       "fullSrc": "/photography/still-water/02.jpg",
       "alt": "A single bird above a blue lake and a narrow line crossing the water.",
+      "camera": {
+        "body": "iPhone 16 Pro",
+        "lens": "iPhone 16 Pro back camera 6.765mm f/1.78",
+        "focalLength": "35mm",
+        "aperture": "f/1.8",
+        "shutter": "1/2907",
+        "iso": 80,
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/still-water/_derived/002-02-480.webp",
@@ -76,7 +95,8 @@
           "src": "/photography/still-water/_derived/002-02-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2026-03-07T18:22:54+08:00"
     },
     {
       "id": "03.jpg",
@@ -86,6 +106,15 @@
       "src": "/photography/still-water/_derived/003-03-1600.webp",
       "fullSrc": "/photography/still-water/03.jpg",
       "alt": "Blue water, a distant mountain ridge and fine clouds across an open sky.",
+      "camera": {
+        "body": "iPhone 16 Pro",
+        "lens": "iPhone 16 Pro back camera 6.765mm f/1.78",
+        "focalLength": "35mm",
+        "aperture": "f/1.8",
+        "shutter": "1/2703",
+        "iso": 80,
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/still-water/_derived/003-03-480.webp",
@@ -111,7 +140,8 @@
           "src": "/photography/still-water/_derived/003-03-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2026-03-07T18:23:19+08:00"
     },
     {
       "id": "n06-blue-horizon.jpg",
@@ -121,6 +151,14 @@
       "src": "/photography/still-water/_derived/001-n06-blue-horizon-1600.webp",
       "fullSrc": "/photography/still-water/n06-blue-horizon.jpg",
       "alt": "A small sailboat crossing blue water below a long, low mountain ridge.",
+      "camera": {
+        "body": "Canon EOS R6",
+        "lens": "RF24-105mm F4-7.1 IS STM",
+        "focalLength": "105mm",
+        "aperture": "f/18",
+        "shutter": "1/125",
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/still-water/_derived/001-n06-blue-horizon-480.webp",
@@ -146,7 +184,8 @@
           "src": "/photography/still-water/_derived/001-n06-blue-horizon-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-08-15T18:14:42"
     },
     {
       "id": "n18-lake-and-cloud.jpg",
@@ -156,6 +195,13 @@
       "src": "/photography/still-water/_derived/002-n18-lake-and-cloud-1600.webp",
       "fullSrc": "/photography/still-water/n18-lake-and-cloud.jpg",
       "alt": "A bright open lake and a distant ridge below scattered white clouds.",
+      "camera": {
+        "focalLength": "82mm",
+        "aperture": "f/9",
+        "shutter": "1/200",
+        "exposureCompensation": "+0.5",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/still-water/_derived/002-n18-lake-and-cloud-480.webp",
@@ -191,6 +237,13 @@
       "src": "/photography/still-water/_derived/003-n35-water-and-concrete-1600.webp",
       "fullSrc": "/photography/still-water/n35-water-and-concrete.jpg",
       "alt": "Tiny figures walking along a curved concrete edge beside a broad plane of turquoise water.",
+      "camera": {
+        "focalLength": "95mm",
+        "aperture": "f/9",
+        "shutter": "1/320",
+        "exposureCompensation": "0",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/still-water/_derived/003-n35-water-and-concrete-480.webp",
@@ -216,7 +269,8 @@
           "src": "/photography/still-water/_derived/003-n35-water-and-concrete-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-08-19T01:16:20+08:00"
     }
   ],
   "description": "Quiet surfaces, distant horizons and small traces of movement.",

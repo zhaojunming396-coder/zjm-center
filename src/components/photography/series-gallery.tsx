@@ -5,6 +5,7 @@ import type { PhotographySeries } from "@/data/photography-types";
 import { resolvePhotoPresentation } from "@/data/photography-presentation";
 import { PhotoImage } from "./photo-image";
 import { PhotographViewer } from "./photograph-viewer";
+import { PhotoDetails } from "./photo-details";
 import styles from "./photography.module.css";
 
 const sizeClass = { hero: styles.spreadHero, large: "", medium: styles.spreadMedium, small: styles.spreadSmall };
@@ -43,7 +44,8 @@ export function SeriesGallery({ series }: { series: PhotographySeries }) {
                       <PhotoImage photo={photo} eager={startIndex === 0} sizes={sizes} />
                     </button>
                     <figcaption>
-                      {String(index + 1).padStart(2, "0")} / {String(photos.length).padStart(2, "0")}
+                      <span>{String(index + 1).padStart(2, "0")} / {String(photos.length).padStart(2, "0")}</span>
+                      <PhotoDetails photo={photo} />
                     </figcaption>
                   </figure>
                 );

@@ -1,5 +1,10 @@
 import type { Metadata, Viewport } from "next";
+import { SignalPopup } from "@/components/signal-popup";
 import { allowIndexing, pageMetadata, site, siteUrl } from "@/lib/site";
+import "@fontsource-variable/plus-jakarta-sans/wght.css";
+import "@fontsource/instrument-serif/latin-400.css";
+import "@fontsource/instrument-serif/latin-400-italic.css";
+import "@fontsource-variable/jetbrains-mono/wght.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -26,7 +31,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" data-scroll-behavior="smooth">
-      <body>{children}</body>
+      <body>
+        {children}
+        <SignalPopup />
+      </body>
     </html>
   );
 }

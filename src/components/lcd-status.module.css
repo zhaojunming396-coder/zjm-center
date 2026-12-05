@@ -1,0 +1,87 @@
+.lcd {
+  --lcd-bg: #151b17;
+  --lcd-glow: #9be7a6;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 30px;
+  min-width: 248px;
+  padding: 0 14px 0 12px;
+  border-radius: 3px;
+  background:
+    radial-gradient(rgb(155 231 166 / 0.07) 0.6px, transparent 0.8px) 0 0 / 3px 3px,
+    var(--lcd-bg);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.04),
+    inset 0 1px 6px rgb(0 0 0 / 0.6),
+    0 0 0 1px #c9c9c2;
+  color: var(--lcd-glow);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  cursor: pointer;
+  user-select: none;
+}
+
+.lcd::after {
+  /* faint scanlines */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(to bottom, rgb(0 0 0 / 0.18) 0 1px, transparent 1px 3px);
+  pointer-events: none;
+}
+
+.led {
+  flex: none;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--lcd-glow);
+  box-shadow: 0 0 6px var(--lcd-glow);
+  animation: pulse 2.4s ease-in-out infinite;
+}
+
+.readout {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-shadow: 0 0 6px rgb(155 231 166 / 0.45);
+  font-variant-numeric: tabular-nums;
+}
+
+.lcd[data-decoded] {
+  --lcd-glow: #b7f0c0;
+}
+
+.lcd:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+@media (max-width: 1000px) {
+  .lcd { min-width: 0; }
+}
+
+@media (max-width: 700px) {
+  .lcd {
+    max-width: calc(100vw - 144px);
+    min-height: 26px;
+    font-size: 9.5px;
+    padding: 0 10px;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .led { animation: none; }
+}

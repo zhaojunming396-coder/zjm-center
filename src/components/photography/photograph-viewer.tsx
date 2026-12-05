@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState, type PointerEvent, type RefObject } from "react";
 import type { Photo } from "@/data/photography-types";
+import { PhotoDetails } from "./photo-details";
 import styles from "./photography.module.css";
 
 type LoadState = "loading" | "ready" | "slow" | "error";
@@ -14,7 +15,7 @@ function largestSource(photo: Photo) {
   if (photo.sources?.length) {
     return photo.sources.reduce((current, candidate) => current.width > candidate.width ? current : candidate);
   }
-  return { src: photo.fullSrc ?? photo.src, width: photo.width };
+  return { src: photo.src, width: photo.width };
 }
 
 export function PhotographViewer({
@@ -49,6 +50,7 @@ export function PhotographViewer({
     pinch: null as null | { distance: number; mid: { x: number; y: number }; scale: number; x: number; y: number },
     start: null as null | { x: number; y: number; offsetX: number; offsetY: number; scale: number },
   });
+  const [retryAttempt, setRetryAttempt] = useState(0);
   const [loadState, setLoadState] = useState<LoadState>("loading");
   const [level, setLevel] = useState("1×");
   const [zoomed, setZoomed] = useState(false);
@@ -121,6 +123,7 @@ export function PhotographViewer({
       if (element.open) element.close();
       return;
     }
+    const returnFocus = trigger.current;
     previousOverflow.current = document.body.style.overflow;
     element.showModal();
     document.body.style.overflow = "hidden";
@@ -129,7 +132,7 @@ export function PhotographViewer({
       if (element.open) element.close();
       document.body.style.overflow = previousOverflow.current;
       document.dispatchEvent(new CustomEvent("photography-viewer", { detail: { open: false } }));
-      trigger.current?.focus({ preventScroll: true });
+      returnFocus?.focus({ preventScroll: true });
     };
   }, [open, trigger]);
 
@@ -174,7 +177,7 @@ export function PhotographViewer({
       img.removeEventListener("load", onLoad);
       img.removeEventListener("error", onError);
     };
-  }, [layout, open, photo]);
+  }, [layout, open, photo, retryAttempt]);
 
   useEffect(() => {
     const frame = media.current;
@@ -191,9 +194,9 @@ export function PhotographViewer({
 
   const retry = () => {
     if (!photo || !image.current) return;
+    image.current.removeAttribute("srcset");
     image.current.removeAttribute("src");
-    image.current.src = photo.src;
-    setLoadState("loading");
+    setRetryAttempt((attempt) => attempt + 1);
   };
 
   const onPointerDown = (event: PointerEvent<HTMLDivElement>) => {
@@ -300,7 +303,7 @@ export function PhotographViewer({
         ref={media}
         className={styles.viewerMedia}
         data-zoomed={zoomed}
-        onDoubleClick={() => { if (geometry.current.ready) geometry.current.scale > 1.01 ? fit() : zoomTo(2); }}
+        onDoubleClick={() => { if (geometry.current.ready) { if (geometry.current.scale > 1.01) fit(); else zoomTo(2); } }}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={(event) => endPointer(event)}
@@ -314,7 +317,10 @@ export function PhotographViewer({
         </div>
       </div>
       <div className={styles.viewerCaption}>
-        <span>{photo?.alt ?? ""}</span>
+        <div className={styles.viewerCaptionText}>
+          <span>{photo?.alt ?? ""}</span>
+          {photo ? <PhotoDetails photo={photo} /> : null}
+        </div>
         <a href={photo?.src ?? "#"} download={downloadName}>Download web image</a>
       </div>
       <div className={styles.viewerBottom}>

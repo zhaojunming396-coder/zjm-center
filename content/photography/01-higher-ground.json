@@ -16,6 +16,15 @@
       "src": "/photography/higher-ground/_derived/001-01-1600.webp",
       "fullSrc": "/photography/higher-ground/01.jpg",
       "alt": "Snow-covered mountain peaks beneath low cloud, above dark forested foothills.",
+      "camera": {
+        "body": "iPhone 16 Pro",
+        "lens": "iPhone 16 Pro back triple camera 6.765mm f/1.78",
+        "focalLength": "48mm",
+        "aperture": "f/1.8",
+        "shutter": "1/726",
+        "iso": 64,
+        "exposureCompensation": "-0.7"
+      },
       "sources": [
         {
           "src": "/photography/higher-ground/_derived/001-01-480.webp",
@@ -41,7 +50,8 @@
           "src": "/photography/higher-ground/_derived/001-01-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2026-07-26T07:07:36+08:00"
     },
     {
       "id": "02.jpg",
@@ -51,6 +61,15 @@
       "src": "/photography/higher-ground/_derived/002-02-1600.webp",
       "fullSrc": "/photography/higher-ground/02.jpg",
       "alt": "Buildings and timber walkways on a rocky mountainside disappearing into mist.",
+      "camera": {
+        "body": "Canon EOS R6",
+        "lens": "RF24-105mm F4-7.1 IS STM",
+        "focalLength": "30mm",
+        "aperture": "f/14",
+        "shutter": "1/2000",
+        "iso": 500,
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/higher-ground/_derived/002-02-480.webp",
@@ -76,7 +95,8 @@
           "src": "/photography/higher-ground/_derived/002-02-1620.webp",
           "width": 1620
         }
-      ]
+      ],
+      "takenAt": "2026-07-26T08:56:44+08:00"
     },
     {
       "id": "03.jpg",
@@ -86,6 +106,15 @@
       "src": "/photography/higher-ground/_derived/003-03-1600.webp",
       "fullSrc": "/photography/higher-ground/03.jpg",
       "alt": "A fan of multicoloured prayer flags rising towards a deep blue sky and white clouds.",
+      "camera": {
+        "body": "iPhone 16 Pro",
+        "lens": "iPhone 16 Pro back triple camera 6.765mm f/1.78",
+        "focalLength": "35mm",
+        "aperture": "f/1.8",
+        "shutter": "1/14286",
+        "iso": 50,
+        "exposureCompensation": "-0.7"
+      },
       "sources": [
         {
           "src": "/photography/higher-ground/_derived/003-03-480.webp",
@@ -111,7 +140,8 @@
           "src": "/photography/higher-ground/_derived/003-03-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2026-07-26T11:04:06+08:00"
     },
     {
       "id": "04.jpg",
@@ -121,6 +151,15 @@
       "src": "/photography/higher-ground/_derived/004-04-1600.webp",
       "fullSrc": "/photography/higher-ground/04.jpg",
       "alt": "Streetlights and parked vehicles below a dark mountain silhouette at night.",
+      "camera": {
+        "body": "Canon EOS R6",
+        "lens": "RF24-105mm F4-7.1 IS STM",
+        "focalLength": "80mm",
+        "aperture": "f/14",
+        "shutter": "1/13",
+        "iso": 8000,
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/higher-ground/_derived/004-04-480.webp",
@@ -146,7 +185,8 @@
           "src": "/photography/higher-ground/_derived/004-04-1620.webp",
           "width": 1620
         }
-      ]
+      ],
+      "takenAt": "2026-07-24T21:03:07+08:00"
     },
     {
       "id": "n03-canyon.jpg",
@@ -156,6 +196,14 @@
       "src": "/photography/higher-ground/_derived/001-n03-canyon-1600.webp",
       "fullSrc": "/photography/higher-ground/n03-canyon.jpg",
       "alt": "Layered canyon walls and a winding valley beneath a pale, open sky.",
+      "camera": {
+        "body": "Canon EOS R6",
+        "lens": "RF24-105mm F4-7.1 IS STM",
+        "focalLength": "95mm",
+        "aperture": "f/9",
+        "shutter": "1/320",
+        "exposureCompensation": "0"
+      },
       "sources": [
         {
           "src": "/photography/higher-ground/_derived/001-n03-canyon-480.webp",
@@ -181,7 +229,8 @@
           "src": "/photography/higher-ground/_derived/001-n03-canyon-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-07-18T07:01:57"
     },
     {
       "id": "n09-mountain-and-cabin.jpg",
@@ -191,6 +240,13 @@
       "src": "/photography/higher-ground/_derived/002-n09-mountain-and-cabin-1600.webp",
       "fullSrc": "/photography/higher-ground/n09-mountain-and-cabin.jpg",
       "alt": "A steep mountain peak beneath blue-grey cloud above a small cabin and trees.",
+      "camera": {
+        "focalLength": "105mm",
+        "aperture": "f/13",
+        "shutter": "1/400",
+        "exposureCompensation": "-0.7",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/higher-ground/_derived/002-n09-mountain-and-cabin-480.webp",
@@ -216,7 +272,8 @@
           "src": "/photography/higher-ground/_derived/002-n09-mountain-and-cabin-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-07-21T21:59:48-06:00"
     },
     {
       "id": "n19-boat-below-peaks.jpg",
@@ -226,6 +283,13 @@
       "src": "/photography/higher-ground/_derived/003-n19-boat-below-peaks-1600.webp",
       "fullSrc": "/photography/higher-ground/n19-boat-below-peaks.jpg",
       "alt": "A small boat with passengers below a lakeside cabin and a jagged mountain range.",
+      "camera": {
+        "focalLength": "88mm",
+        "aperture": "f/9",
+        "shutter": "1/200",
+        "exposureCompensation": "+0.3",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/higher-ground/_derived/003-n19-boat-below-peaks-480.webp",
@@ -261,6 +325,13 @@
       "src": "/photography/higher-ground/_derived/004-n34-distant-range-1600.webp",
       "fullSrc": "/photography/higher-ground/n34-distant-range.jpg",
       "alt": "A long jagged mountain range beneath a clouded blue sky above an open plain.",
+      "camera": {
+        "focalLength": "105mm",
+        "aperture": "f/11",
+        "shutter": "1/320",
+        "exposureCompensation": "0",
+        "body": "Canon"
+      },
       "sources": [
         {
           "src": "/photography/higher-ground/_derived/004-n34-distant-range-480.webp",
@@ -286,7 +357,8 @@
           "src": "/photography/higher-ground/_derived/004-n34-distant-range-2400.webp",
           "width": 2400
         }
-      ]
+      ],
+      "takenAt": "2025-07-21T21:59:47-06:00"
     }
   ],
   "description": "Mountains, low cloud and the traces of a journey.",
